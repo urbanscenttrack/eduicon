@@ -45,6 +45,7 @@ img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{fon
 .story .n p{margin-top:16px;font-size:18px;color:rgba(255,255,255,.75)}
 .story h2{font-size:clamp(26px,3vw,40px);line-height:1.5;font-weight:700;letter-spacing:-.035em}
 .story h2 b{color:var(--orange)}
+.story .msg{margin-top:56px;font-size:20px;line-height:1.7;color:rgba(255,255,255,.85)}
 .story .src{margin-top:40px;font-size:13px;color:rgba(255,255,255,.4)}
 
 /* 3. 미션·비전 */
@@ -93,13 +94,18 @@ img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{fon
 /* 6. 현장 + 후기 */
 .field{padding:160px 0 80px}
 .field h2,.rev h2,.pt h2{font-size:44px;line-height:1.4;font-weight:800;letter-spacing:-.04em}
-.field .g{margin-top:56px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.field .g a{display:block}
-.field .g .ph{border-radius:20px;overflow:hidden;aspect-ratio:1/1}
-.field .g img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
-.field .g a:hover img{transform:scale(1.05)}
-.field .g h3{margin-top:18px;font-size:20px;font-weight:700}
-.field .g p{margin-top:6px;font-size:15px;color:#8A8E9C}
+.fhd{display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
+.fhd .lead{margin-top:14px;font-size:18px;color:var(--ink2)}
+.fhd .more{flex:none;display:flex;align-items:center;gap:6px;font-size:15px;font-weight:700;border-bottom:1.5px solid var(--ink);padding-bottom:4px}
+.fhd .more svg{width:16px;height:16px}
+.fgrid{margin-top:48px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px 20px}
+.fcard{display:block}
+.fcard .ph{border-radius:18px;overflow:hidden;aspect-ratio:4/3;background:var(--warm)}
+.fcard img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.fcard:hover img{transform:scale(1.05)}
+.fcard .tg{margin-top:14px;display:flex;flex-wrap:wrap;gap:4px 10px;font-size:14px;color:#8A8E9C}
+.fcard .tg span:first-child{font-weight:700;color:var(--ink)}
+.fmob{display:none}
 .rev{padding:80px 0 160px;overflow:hidden}
 .rev .track{display:flex;gap:20px;width:max-content;margin-top:56px;animation:mq 70s linear infinite}
 @keyframes mq{to{transform:translateX(-50%)}}
@@ -151,8 +157,9 @@ footer b{color:var(--ink)}
 .ph-zoom{overflow:hidden}.ph-zoom img{transform:scale(1.12);transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}.in .ph-zoom img,.ph-zoom.in img{transform:none}
 
 @media (max-width:900px){
+  .fgrid{grid-template-columns:repeat(2,1fr)}
   .hdr nav{display:none}
-  .mv .grid,.field .g{grid-template-columns:1fr}
+  .mv .grid{grid-template-columns:1fr}
   .fit{flex-direction:column;height:auto}.ft{flex:none!important;min-height:420px}.ft ul{opacity:1;transform:none;pointer-events:auto}.ft-h h3{font-size:24px}
   .num .row,.story .nums{grid-template-columns:1fr 1fr}.num .card{min-height:220px;padding:24px}.num .card b{font-size:48px}
   .pt .g{grid-template-columns:repeat(3,1fr)}
@@ -162,6 +169,40 @@ footer b{color:var(--ink)}
   .fcta{height:56px;padding:0 28px;font-size:16px;bottom:16px}
   .totop{display:none}
   .pt .ci{width:170px;height:80px}
+}
+@media (max-width:600px){
+  /* 모바일 글자 단계: 제목 24 · 본문 15 · 카드 제목 16 · 보조 13 · 큰 숫자 40/30 */
+  .hdr{height:58px}.hdr img{height:19px;transform:translateY(-1px)}
+  .hero h1{font-size:30px}.hero .tag{font-size:15px}
+  .num h2,.biz .hd h2,.field h2,.rev h2,.pt h2,.ct h2{font-size:24px;line-height:1.4}
+  .story h2{font-size:20px;line-height:1.5}
+  .num .lead,.biz .hd p,.fhd .lead,.ct .lead,.story .msg{font-size:15px;line-height:1.65}
+  .biz .eye{font-size:13px}
+  .story,.num,.biz,.pt,.ct{padding:72px 0}
+  .field{padding:72px 0 32px}.rev{padding:32px 0 72px}.state{padding:56px 0}
+  .story .nums{margin-top:32px;gap:16px}.story .n{padding-top:16px}.story .n b{font-size:40px}.story .n p{font-size:13px;margin-top:8px}.story .msg{margin-top:32px}.story .src{margin-top:20px;font-size:12px}
+  .num .row{margin-top:28px;gap:10px}.num .card{min-height:0;padding:18px 16px;border-radius:16px;box-shadow:0 10px 30px -18px rgba(22,24,43,.25)}.num .card h4{font-size:15px}.num .card p{font-size:13px;margin-top:4px}.num .card b{margin-top:14px;font-size:30px}.num .card b em{font-size:14px;top:3px}.num .note{margin-top:12px;font-size:12px}
+  .fit{margin-top:28px;gap:10px}
+  .ft{min-height:0!important;display:flex;flex-direction:column;border-radius:18px}
+  .ft::after{background:linear-gradient(0deg,rgba(20,26,48,.92),rgba(20,26,48,.72))}
+  .ft-h{position:relative;left:auto;right:auto;top:auto;padding:20px 18px 2px}
+  .ft-h small{font-size:12px}.ft-h h3{font-size:18px;margin-top:2px}
+  .ft ul{position:relative;left:auto;right:auto;bottom:auto;padding:0 18px 6px}
+  .ft li a{padding:11px 0;grid-template-columns:24px 1fr 16px;gap:8px}.ft li a i{font-size:12px}.ft li a span{font-size:15px}.ft li a em{font-size:12px}
+  .fhd{flex-direction:column;align-items:flex-start;gap:12px}.fhd .more{font-size:14px}
+  .fhd .more{display:none}
+  .fgrid{margin-top:24px;grid-template-columns:1fr 1fr;gap:18px 10px}
+  .fgrid .fcard:nth-child(n+5){display:none}
+  .fmob{display:flex;justify-content:center;margin-top:20px}
+  .fcafe{width:100%;height:48px;border:1px solid var(--line);border-radius:12px;background:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:700;color:var(--ink)}
+  .fcard.fcard .ph{border-radius:12px}.fcard .tg{font-size:12px;margin-top:8px;gap:2px 6px}
+  .rev .track{margin-top:20px;gap:8px}.rev figure{width:220px;min-height:0;padding:16px 16px 14px;border-radius:14px}.rev figure .q{width:16px;height:16px;margin-bottom:8px}.rev figure h3{font-size:14px;line-height:1.45}.rev figure p{font-size:12.5px;line-height:1.6;margin-top:6px}.rev figure small{font-size:11.5px;padding-top:12px;gap:6px}.rev figure small::before{width:5px;height:5px}
+  .state p{font-size:18px}.state p br{display:none}
+  .pt .band{margin-top:24px}.ptrack{gap:8px}.ptrack.back{margin-top:8px}.pt .ci{width:104px;height:52px;border-radius:10px;padding:8px 10px}.pt .ci img{max-height:28px}
+  .ct .wrap{gap:28px}.ct .card{padding:24px;border-radius:20px}.ct .card .h{font-size:13px}.ct .card .tel{font-size:24px}.ct .card .mail{font-size:15px}.ct .card .btn{margin-top:20px;height:50px;font-size:15px;border-radius:14px}
+  .ct .mark{width:220px;right:-70px;opacity:.06}
+  footer{font-size:12px;padding:32px 0 96px}
+  .fcta{height:52px;padding:0 24px;font-size:15px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.story p,.state p{opacity:1;transform:none}}
 </style>
@@ -195,7 +236,7 @@ footer b{color:var(--ink)}
       <div class="n rv" style="--d:.1s"><b><span data-count="82.3" data-dec="1">82.3</span><em>%</em></b><p>학교 밖 경제교육이 필요하다</p></div>
       <div class="n hot rv" style="--d:.3s"><b><span data-count="4">4</span><em>%</em></b><p>최근 3년 안에 실제로 교육을 받았다</p></div>
     </div>
-    <p class="rv" style="--d:.5s;margin-top:56px;font-size:20px;line-height:1.7;color:rgba(255,255,255,.85)">에듀이콘은 이 빈자리를 채우기 위해 시작했습니다.<br>금융 실무와 교육 현장의 전문가가 직접 기획하고 가르칩니다.</p>
+    <p class="rv msg" style="--d:.5s">에듀이콘은 이 빈자리를 채우기 위해 시작했습니다.<br>금융 실무와 교육 현장의 전문가가 직접 기획하고 가르칩니다.</p>
     <p class="src">출처: 기획재정부·KDI 「2023 전 국민 경제이해력 조사」</p>
   </div>
 </section>
@@ -229,12 +270,9 @@ footer b{color:var(--ink)}
 <!-- 6. 현장 + 후기 -->
 <section class="field" id="field" aria-labelledby="fd-h">
   <div class="wrap">
-    <h2 class="rv" id="fd-h">학교와 기관, 마을에서<br>함께한 시간</h2>
-    <div class="g">
-      <a class="rv" href="https://cafe.naver.com/eduicon1004" target="_blank" rel="noopener"><div class="ph"><img src="assets/img/field-1.jpg" alt="청소년 금융·경제 교육 현장" loading="lazy"></div><h3>청소년 금융·경제 교육</h3><p>4회기 · 36시간</p></a>
-      <a class="rv" style="--d:.12s" href="https://cafe.naver.com/eduicon1004" target="_blank" rel="noopener"><div class="ph"><img src="assets/img/field-4.jpg" alt="청소년 금융·경제 교육 현장" loading="lazy"></div><h3>청소년 금융·경제 교육</h3><p>8회기 · 48시간</p></a>
-      <a class="rv" style="--d:.24s" href="https://cafe.naver.com/eduicon1004" target="_blank" rel="noopener"><div class="ph"><img src="assets/img/field-5.jpg" alt="청소년 금융·경제 교육 현장" loading="lazy"></div><h3>청소년 금융·경제 교육</h3><p>3회기 · 120시간</p></a>
-    </div>
+    <div class="fhd rv"><div><h2 id="fd-h">배움이 일어나는 현장</h2><p class="lead">학교와 기관, 마을 곳곳에서 에듀이콘의 교육이 이어지고 있습니다.</p></div><a class="more" href="https://cafe.naver.com/eduicon1004" target="_blank" rel="noopener">카페에서 더 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+    <div class="fgrid rv" id="fgrid"><a class="fcard" href="https://cafe.naver.com/eduicon1004" target="_blank" rel="noopener"><div class="ph"><img src="assets/img/act-1.jpg" alt="청소년 금융·경제 교육 현장" loading="lazy" style="object-position:50% 50%"></div><p class="tg"><span>#청소년</span><span>#금융·경제</span></p></a><a class="fcard" href="https://cafe.naver.com/eduicon1004" target="_blank" rel="noopener"><div class="ph"><img src="assets/img/act-6.jpg" alt="시니어 디지털금융 교육 현장" loading="lazy" style="object-position:50% 60%"></div><p class="tg"><span>#시니어</span><span>#디지털금융</span></p></a><a class="fcard" href="https://cafe.naver.com/eduicon1004" target="_blank" rel="noopener"><div class="ph"><img src="assets/img/act-2.jpg" alt="청소년 융합 교육 현장" loading="lazy" style="object-position:50% 40%"></div><p class="tg"><span>#청소년</span><span>#융합</span></p></a><a class="fcard" href="https://cafe.naver.com/eduicon1004" target="_blank" rel="noopener"><div class="ph"><img src="assets/img/act-8.jpg" alt="성인 평생교육 교육 현장" loading="lazy" style="object-position:50% 50%"></div><p class="tg"><span>#성인</span><span>#평생교육</span></p></a><a class="fcard" href="https://cafe.naver.com/eduicon1004" target="_blank" rel="noopener"><div class="ph"><img src="assets/img/act-4.jpg" alt="청소년 금융·경제 교육 현장" loading="lazy" style="object-position:50% 50%"></div><p class="tg"><span>#청소년</span><span>#금융·경제</span></p></a><a class="fcard" href="https://cafe.naver.com/eduicon1004" target="_blank" rel="noopener"><div class="ph"><img src="assets/img/act-7.jpg" alt="성인 컨설팅 교육 현장" loading="lazy" style="object-position:50% 50%"></div><p class="tg"><span>#성인</span><span>#컨설팅</span></p></a><a class="fcard" href="https://cafe.naver.com/eduicon1004" target="_blank" rel="noopener"><div class="ph"><img src="assets/img/act-3.jpg" alt="청소년 금융·경제 교육 현장" loading="lazy" style="object-position:50% 50%"></div><p class="tg"><span>#청소년</span><span>#금융·경제</span></p></a><a class="fcard" href="https://cafe.naver.com/eduicon1004" target="_blank" rel="noopener"><div class="ph"><img src="assets/img/act-5.jpg" alt="청소년 금융·경제 교육 현장" loading="lazy" style="object-position:50% 35%"></div><p class="tg"><span>#청소년</span><span>#금융·경제</span></p></a><a class="fcard" href="https://cafe.naver.com/eduicon1004" target="_blank" rel="noopener"><div class="ph"><img src="assets/img/act-9.jpg" alt="청소년 금융·경제 교육 현장" loading="lazy" style="object-position:50% 50%"></div><p class="tg"><span>#청소년</span><span>#금융·경제</span></p></a></div>
+    <div class="fmob"><a class="fcafe" href="https://cafe.naver.com/eduicon1004" target="_blank" rel="noopener">카페에서 더 보기 ↗</a></div>
   </div>
 </section>
 <section class="rev" aria-labelledby="rv-h">
