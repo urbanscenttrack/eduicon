@@ -109,6 +109,7 @@ img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{fon
 .rev{padding:80px 0 160px;overflow:hidden}
 .rev .track{display:flex;gap:20px;width:max-content;margin-top:56px;animation:mq 70s linear infinite}
 @keyframes mq{to{transform:translateX(-50%)}}
+.rev .rband{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}.rev .track:hover{animation-play-state:paused}
 .rev figure{flex:none;width:400px;border-radius:24px;background:var(--warm);padding:40px;display:flex;flex-direction:column;min-height:280px}
 .rev figure .q{width:32px;height:32px;color:var(--orange);margin-bottom:20px}
 .rev figure h3{font-size:22px;line-height:1.45;font-weight:700}
@@ -277,7 +278,7 @@ footer b{color:var(--ink)}
 </section>
 <section class="rev" aria-labelledby="rv-h">
   <div class="wrap"><h2 class="rv" id="rv-h">교육이 끝난 뒤<br>참여자들이 남긴 이야기</h2></div>
-  <div class="track" id="revTrack">
+  <div class="rband"><div class="track" id="revTrack">
     <figure><svg class="q" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 18v-5c0-4 2-7 6-8l1 2c-2 1-3 3-3 5h3v6H4Zm9 0v-5c0-4 2-7 6-8l1 2c-2 1-3 3-3 5h3v6h-7Z"/></svg><h3>전 여전히 경제를 고를 거예요.</h3><p>5개 수업 중에 다시 신청하라고 해도 전 여전히 경제를 고를 거예요. 지루할 거라고 생각했던 경제가 정말 재미있었고 행복했어요.</p><small>교육 참여 학생</small></figure>
     <figure><svg class="q" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 18v-5c0-4 2-7 6-8l1 2c-2 1-3 3-3 5h3v6H4Zm9 0v-5c0-4 2-7 6-8l1 2c-2 1-3 3-3 5h3v6h-7Z"/></svg><h3>제일 도움이 되고 인상 깊었다.</h3><p>지금까지 들은 수업 중 제일 도움이 되고 인상 깊었다.</p><small>교육 참여 학생</small></figure>
     <figure><svg class="q" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 18v-5c0-4 2-7 6-8l1 2c-2 1-3 3-3 5h3v6H4Zm9 0v-5c0-4 2-7 6-8l1 2c-2 1-3 3-3 5h3v6h-7Z"/></svg><h3>집에서 아이와 함께 실천하기 좋아요.</h3><p>나눠주신 프린트물을 토대로 집에서 아이들과 실천하기 좋은 것 같아요. 만족도에 대한 생각은 미처 몰랐는데, 좋은 습관을 들일 수 있을 것 같네요.</p><small>학부모</small></figure>
@@ -288,7 +289,7 @@ footer b{color:var(--ink)}
     <figure><svg class="q" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 18v-5c0-4 2-7 6-8l1 2c-2 1-3 3-3 5h3v6H4Zm9 0v-5c0-4 2-7 6-8l1 2c-2 1-3 3-3 5h3v6h-7Z"/></svg><h3>잘 몰랐던 금융 지식을 알게 되었어요.</h3><p>잘 몰랐던 금융 지식에 대해 알게 되어 좋았습니다.</p><small>성인 학습자</small></figure>
     <figure><svg class="q" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 18v-5c0-4 2-7 6-8l1 2c-2 1-3 3-3 5h3v6H4Zm9 0v-5c0-4 2-7 6-8l1 2c-2 1-3 3-3 5h3v6h-7Z"/></svg><h3>보드게임 했던 것들, 잊지 않을게요.</h3><p>선생님의 에피소드와 보드게임 했던 것들, 잊지 않을게요.</p><small>교육 참여 학생</small></figure>
     <figure><svg class="q" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 18v-5c0-4 2-7 6-8l1 2c-2 1-3 3-3 5h3v6H4Zm9 0v-5c0-4 2-7 6-8l1 2c-2 1-3 3-3 5h3v6h-7Z"/></svg><h3>어렵게만 느꼈던 경제 용어가 쉬워졌어요.</h3><p>알지 못했고 어렵다고 생각했던 경제 용어나 상식들을 설명 들어서 좋았습니다.</p><small>성인 학습자</small></figure>
-  </div>
+  </div></div>
 </section>
 
 <!-- 7. 주황 문장 띠 -->
