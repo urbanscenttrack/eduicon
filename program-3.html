@@ -192,12 +192,13 @@ footer .fl i{font-style:normal}
 
 
 
+
 /* ===== 퀵메뉴·모바일 메뉴 (공통) ===== */
 .fcta,.totop{display:none!important}
 .eq-side{position:fixed;right:24px;top:50%;transform:translateY(-50%);z-index:70;width:84px;display:flex;flex-direction:column;align-items:center;gap:10px}
 .eq-side{opacity:0;visibility:hidden;transform:translate(16px,-50%);transition:opacity .35s,transform .35s,visibility .35s}.eq-side.show{opacity:1;visibility:visible;transform:translate(0,-50%)}
 .eq-side .eq-top{opacity:1;pointer-events:auto}
-.eq-logo{width:84px;height:84px;border-radius:50%;background:#fff;box-shadow:0 12px 30px -12px rgba(22,24,43,.3);display:grid;place-items:center;padding:14px}.eq-logo img{width:100%;height:auto}
+.eq-logo{cursor:default;width:84px;height:84px;border-radius:50%;background:#fff;box-shadow:0 12px 30px -12px rgba(22,24,43,.3);display:grid;place-items:center;padding:14px}.eq-logo img{width:100%;height:auto}
 .eq-bar{width:76px;background:#202860;border-radius:40px;padding:8px 0;display:flex;flex-direction:column;align-items:center;box-shadow:0 18px 40px -14px rgba(32,40,96,.6)}
 .eq-bar i{width:28px;height:1px;background:rgba(255,255,255,.18)}
 .eq-it{display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 0;width:100%;color:#fff;font-size:12px;font-weight:700;line-height:1.3;text-align:center;letter-spacing:-.02em}.eq-it svg{width:24px;height:24px}.eq-it:hover{opacity:.8}
@@ -279,7 +280,7 @@ body.eq-lock{overflow:hidden}
 })();
 </script>
 <!-- 퀵메뉴 -->
-<aside class="eq-side" aria-label="빠른 메뉴"><a class="eq-logo" href="index.html" aria-label="에듀이콘 홈"><img src="assets/img/logo-mark.png" alt=""></a>
+<aside class="eq-side" aria-label="빠른 메뉴"><div class="eq-logo" aria-hidden="true"><img src="assets/img/logo-mark.png" alt=""></div>
 <div class="eq-bar"><a class="eq-it" href="contact.html?biz=3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4Z"/><path d="M13 7l4 4"/></svg><span>교육문의</span></a><i></i><a class="eq-it" href="https://cafe.naver.com/eduicon1004" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8.5" r="3.2"/><path d="M3 19c0-3.3 2.7-5.6 6-5.6s6 2.3 6 5.6"/><path d="M15.5 5.6a3 3 0 0 1 0 5.8M17.5 13.8c2 .6 3.5 2.6 3.5 5.2"/></svg><span>네이버<br>카페</span></a></div>
 <a class="eq-top" href="#" aria-label="맨 위로"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></a></aside>
 <div class="eq-mbar" aria-label="빠른 메뉴"><a class="eq-cta" href="contact.html?biz=3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4Z"/><path d="M13 7l4 4"/></svg>교육문의</a><a class="eq-ic" href="https://cafe.naver.com/eduicon1004" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8.5" r="3.2"/><path d="M3 19c0-3.3 2.7-5.6 6-5.6s6 2.3 6 5.6"/><path d="M15.5 5.6a3 3 0 0 1 0 5.8M17.5 13.8c2 .6 3.5 2.6 3.5 5.2"/></svg><span>카페</span></a><a class="eq-top2" href="#" aria-label="맨 위로"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg><span>TOP</span></a></div>
