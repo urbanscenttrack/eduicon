@@ -401,6 +401,16 @@ a.eq-kk[aria-disabled]{cursor:pointer}
   .masc-m{display:block;position:absolute;right:-4px;width:100px;height:auto;transform:rotate(6deg);pointer-events:none}
   .ct{padding-bottom:84px!important}
 }
+
+/* ===== 모바일: 주황 띠 줄바꿈 · 기관 로고 정리 ===== */
+br.mbr2{display:none}
+@media (max-width:600px){
+  .state{padding:72px 0!important}.state p{font-size:19px!important;line-height:1.6!important}
+  .state p br.mbr2,.state p br.kb{display:inline!important}
+  .pt .band{margin-top:28px!important}
+  .pt .ci{background:#fff!important;width:120px!important;height:60px!important;border-radius:12px!important;padding:8px 12px!important}
+  .ptrack{gap:10px!important}.ptrack.back{margin-top:10px!important}
+}
 </style>
 </head>
 <body>
@@ -490,7 +500,7 @@ a.eq-kk[aria-disabled]{cursor:pointer}
 
 <!-- 7. 주황 문장 띠 -->
 <section class="state" aria-label="에듀이콘의 약속">
-  <div class="wrap"><p class="rv">나이와 상관없이 누구나 필요한 배움을 누릴 수 있도록, <br>찾아가는 교육을 이어갑니다.</p></div>
+  <div class="wrap"><p class="rv">나이와 상관없이 누구나 <br class="mbr2">필요한 배움을 누릴 수 있도록, <br class="kb">찾아가는 교육을 이어갑니다.</p></div>
   <img class="masc" src="assets/img/mascot.webp" alt="" aria-hidden="true">
 </section>
 
