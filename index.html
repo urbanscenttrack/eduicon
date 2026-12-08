@@ -429,10 +429,10 @@ br.mbr2{display:none}
 
 /* ===== 히어로 등장 효과: 첫 사진이 뜬 뒤 천천히 ===== */
 .hero .ln{animation:none;opacity:0;transform:translateY(36px);filter:blur(6px)}
-.hero.go .ln{animation:lnUp2 1.3s cubic-bezier(.16,.84,.3,1) forwards;animation-delay:var(--d,0s)}
+.hero.go .ln{animation:lnUp2 1s cubic-bezier(.16,.84,.3,1) forwards;animation-delay:var(--d,0s)}
 @keyframes lnUp2{0%{opacity:0;transform:translateY(36px);filter:blur(6px)}60%{filter:blur(0)}100%{opacity:1;transform:none;filter:blur(0)}}
 .hero .sl.on img{transition:transform 9s ease-out}
-@media (min-width:601px){.hero.go h1 i{animation:colonPop .8s cubic-bezier(.3,1.4,.5,1) 2.7s both}.hero:not(.go) h1 i{animation:none}}
+@media (min-width:601px){.hero.go h1 i{animation:colonPop .8s cubic-bezier(.3,1.4,.5,1) 1.7s both}.hero:not(.go) h1 i{animation:none}}
 @media (prefers-reduced-motion:reduce){.hero .ln,.hero.go .ln{opacity:1;transform:none;filter:none;animation:none}}
 </style>
 </head>
@@ -453,8 +453,8 @@ br.mbr2{display:none}
   <div class="sl"><img data-src="assets/img/biz-4.webp" alt=""></div>
   <div class="sl"><img data-src="assets/img/biz-5.webp" alt=""></div>
   <div class="tx">
-    <p class="tag ln" style="--d:.2s">에듀이콘 사회적협동조합</p>
-    <h1><span class="ln" style="--d:.75s">삶의 모든 순간에</span><br><span class="ln" style="--d:1.3s">배움을 잇<i>:</i>습니다</span></h1>
+    <p class="tag ln" style="--d:.05s">에듀이콘 사회적협동조합</p>
+    <h1><span class="ln" style="--d:.35s">삶의 모든 순간에</span><br><span class="ln" style="--d:.65s">배움을 잇<i>:</i>습니다</span></h1>
   </div>
   <div class="cue">SCROLL<span></span></div>
 </section>
@@ -624,11 +624,8 @@ if(m.complete)f();else m.addEventListener('load',f);addEventListener('resize',f)
 if(document.readyState==='complete')setTimeout(go,300);else addEventListener('load',function(){setTimeout(go,300)})})();
 </script>
 <script>
-/* 히어로 문구: 첫 사진·글꼴이 준비된 뒤 등장 */
-(function(){var h=document.querySelector('.hero');if(!h)return;var done=false;function go(){if(done)return;done=true;requestAnimationFrame(function(){h.classList.add('go')})}
-var img=h.querySelector('.sl.on img');var p=[];if(img){p.push(img.decode?img.decode().catch(function(){}):new Promise(function(r){img.complete?r():img.onload=r}))}
-if(document.fonts&&document.fonts.ready)p.push(document.fonts.ready);
-Promise.all(p).then(function(){setTimeout(go,250)});setTimeout(go,2500)})();
+/* 히어로 문구: 페이지 열자마자 바로 등장 */
+(function(){var h=document.querySelector('.hero');if(h)requestAnimationFrame(function(){requestAnimationFrame(function(){h.classList.add('go')})})})();
 </script>
 </body>
 </html>
