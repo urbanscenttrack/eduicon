@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://eduicon.kr/sitemap.xml
+Sitemap: https://www.eduicon.kr/sitemap.xml
