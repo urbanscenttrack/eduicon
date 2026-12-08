@@ -443,6 +443,13 @@ br.mbr2{display:none}
 
 /* PC: 조합 이름은 처음부터 보이기 */
 @media (min-width:601px){.hero .tag.ln,.hero.go .tag.ln{opacity:1;transform:none;filter:none;animation:none}}
+
+/* PC: 조합 이름이 처음부터 있으니 두 줄을 앞으로 당김 */
+@media (min-width:601px){
+  .hero h1 .ln:first-child{animation-delay:.05s!important}
+  .hero h1 .ln:last-child{animation-delay:.35s!important}
+  .hero.go h1 i{animation-delay:1.05s!important}
+}
 </style>
 </head>
 <body>
