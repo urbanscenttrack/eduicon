@@ -211,6 +211,8 @@ footer .pp{color:var(--navy);font-weight:800}
 /* 키보드 포커스·본문 바로가기 */
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:3px solid #E07810;outline-offset:3px}
 .skip{position:absolute;left:-9999px;top:12px;z-index:200;background:#202860;color:#fff;padding:10px 16px;border-radius:8px;font-weight:700}.skip:focus{left:16px}
+.intro .sla{display:inline-block;margin-top:18px;padding:8px 18px;border-radius:999px;background:#EEF1F8;font-size:15px;color:var(--ink2)}.intro .sla b{color:var(--navy);font-weight:800}
+@media (max-width:600px){.intro .sla{margin-top:12px;font-size:13px;padding:6px 14px}}
 </style>
 </head>
 <body>
@@ -225,6 +227,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 <section class="intro plain"><div class="wrap">
   <h1>교육문의</h1>
   <p class="one">교육 대상과 희망 일정을 알려주시면 맞춤 과정을 함께 설계합니다.</p>
+  <p class="sla">접수된 문의는 <b>1영업일 이내</b>에 회신드립니다.</p>
 </div></section>
 
 <section class="sec"><div class="wrap">
@@ -265,7 +268,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
   <div class="done" id="done" role="status">
     <div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
     <h2>문의가 접수되었습니다</h2>
-    <p>확인 후 남겨주신 연락처로 연락드리겠습니다.</p>
+    <p>1영업일 이내에 남겨주신 연락처로 연락드리겠습니다.</p>
     <a href="index.html">홈으로 가기</a>
   </div>
   </div>
