@@ -434,6 +434,12 @@ br.mbr2{display:none}
 .hero h1 i{display:inline-block;transform-origin:50% 55%;will-change:transform}
 .hero.go h1 i{animation:colonPop .7s ease-out 1.35s both}
 @media (prefers-reduced-motion:reduce){.hero .ln,.hero.go .ln{opacity:1;transform:none;filter:none;animation:none}}
+
+/* ===== 모바일 히어로: 세 줄 동시에 등장 + ':' 강조 ===== */
+@media (max-width:600px){
+  .hero .ln{--d:.1s!important;animation-delay:.1s!important}
+  .hero.go h1 i{animation:colonPop .7s ease-out .85s both}
+}
 </style>
 </head>
 <body>
