@@ -532,5 +532,10 @@ addEventListener('keydown',function(e){if(e.key==='Escape'&&mm.classList.contain
 })();
 </script>
 <!-- /퀵메뉴 -->
+<script>
+/* 기관·학교 로고 띠: 두 줄의 실제 흐르는 속도를 같게 (띠 길이에 맞춰 시간 계산) */
+(function(){var SPEED=28;function set(){[].forEach.call(document.querySelectorAll('.ptrack'),function(t){var w=t.scrollWidth/2;if(w>0)t.style.animationDuration=(w/SPEED).toFixed(1)+'s'})}
+if(document.readyState==='complete')set();else addEventListener('load',set);addEventListener('resize',set)})();
+</script>
 </body>
 </html>
