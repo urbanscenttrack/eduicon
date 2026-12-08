@@ -422,9 +422,8 @@ br.mbr2{display:none}
 
 /* ===== 히어로 C안: 두 줄이 올라온 뒤 주황 ':' 한 번 강조 (PC만) ===== */
 @media (min-width:601px){
-  .hero h1 i{display:inline-block;transform-origin:50% 60%;animation:colonPop .75s cubic-bezier(.3,1.4,.5,1) 1.3s both}
 }
-@keyframes colonPop{0%{transform:scale(1);text-shadow:0 0 0 rgba(224,120,16,0)}45%{transform:scale(1.45);text-shadow:0 0 28px rgba(224,120,16,.65)}100%{transform:scale(1);text-shadow:0 0 0 rgba(224,120,16,0)}}
+@keyframes colonPop{0%{transform:scale(1);text-shadow:0 0 0 rgba(224,120,16,0)}40%{transform:scale(1.4);text-shadow:0 0 26px rgba(224,120,16,.6)}100%{transform:scale(1);text-shadow:0 0 0 rgba(224,120,16,0)}}
 @media (prefers-reduced-motion:reduce){.hero h1 i{animation:none}}
 
 /* ===== 히어로 등장 효과: 첫 사진이 뜬 뒤 천천히 ===== */
@@ -432,7 +431,8 @@ br.mbr2{display:none}
 .hero.go .ln{animation:lnUp2 1s cubic-bezier(.16,.84,.3,1) forwards;animation-delay:var(--d,0s)}
 @keyframes lnUp2{0%{opacity:0;transform:translateY(36px);filter:blur(6px)}60%{filter:blur(0)}100%{opacity:1;transform:none;filter:blur(0)}}
 .hero .sl.on img{transition:transform 9s ease-out}
-@media (min-width:601px){.hero.go h1 i{animation:colonPop .8s cubic-bezier(.3,1.4,.5,1) 1.7s both}.hero:not(.go) h1 i{animation:none}}
+.hero h1 i{display:inline-block;transform-origin:50% 55%;will-change:transform}
+@media (min-width:601px){.hero.go h1 i{animation:colonPop .7s ease-out 1.35s both}}
 @media (prefers-reduced-motion:reduce){.hero .ln,.hero.go .ln{opacity:1;transform:none;filter:none;animation:none}}
 </style>
 </head>
