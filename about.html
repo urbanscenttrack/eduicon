@@ -250,6 +250,32 @@ footer .fr{text-align:right;white-space:nowrap}footer .fr .pp{display:inline-blo
   .lg4>div{flex-basis:33.333%!important}.lg4 div{height:40px;padding:0 8px}.lg4 img{max-height:20px}.lg4 .tall img{max-height:26px}
   .org{padding:48px 0 56px}.org h2{text-align:left;font-size:21px}.ot{margin-top:20px}
 }
+/* ===== 조직도 모바일 도식 ===== */
+@media (max-width:900px){
+  .ot{position:relative;max-width:420px;margin-left:auto;margin-right:auto}
+  .ot::after{content:"";position:absolute;left:28px;top:72px;bottom:31px;width:2px;background:#C9CEDC;border-radius:2px}
+  .top{display:block!important}.top>span{display:none}
+  .ceo{max-width:none!important;width:100%;position:relative;z-index:1}
+  .aud{display:block!important;margin:14px 0 0 56px;position:relative}.aud i{display:none!important}
+  .aud::before{content:"";position:absolute;left:-26px;top:50%;width:26px;border-top:2px dashed #C9CEDC}
+  .aud .box{text-align:left;padding:12px 16px;border-style:dashed}
+  .aud .box b{display:inline;font-size:15px}.aud .box span{display:inline;margin:0 0 0 8px;font-size:12px}
+  .vl,.hl{display:none!important}
+  .brd{justify-content:flex-start!important;margin:18px 0 0 56px!important;position:relative}
+  .brd::before{content:"";position:absolute;left:-26px;top:50%;width:26px;height:2px;background:#C9CEDC}
+  .d4{grid-template-columns:1fr!important;gap:8px!important;margin:10px 0 0 56px!important}
+  .d4>div{position:relative;padding-top:0!important}
+  .d4>div::before{display:block!important;content:"";position:absolute;left:-26px!important;top:50%!important;width:26px!important;height:2px!important;background:#C9CEDC!important}
+  .d4 .box{display:flex;align-items:baseline;gap:10px;text-align:left;padding:14px 16px!important}
+  .d4 b{flex:none;font-size:15px!important}.d4 span{margin:0!important;font-size:12.5px!important;line-height:1.5!important}.d4 span br{display:none}
+}
+@media (max-width:900px){
+  .ot::after{top:50px;bottom:27px}
+  .ceo{display:flex!important;align-items:baseline;gap:10px;text-align:left!important;padding:14px 18px!important;border-radius:14px!important;box-shadow:none!important}
+  .ceo b{font-size:16px!important}.ceo span{margin:0!important;font-size:12.5px!important;opacity:.85}
+  .aud{margin:14px 0 0 56px!important;width:calc(100% - 56px)!important;max-width:none!important;justify-self:stretch!important;transform:none!important}
+  .aud .box{width:auto!important}
+}
 /* ===== 퀵메뉴·모바일 메뉴 (공통) ===== */
 .fcta,.totop{display:none!important}
 .eq-side{position:fixed;right:24px;top:50%;transform:translateY(-50%);z-index:70;width:84px;display:flex;flex-direction:column;align-items:center;gap:10px}
@@ -328,7 +354,7 @@ a.eq-kk[aria-disabled]{cursor:pointer}
     <div class="brd"><span>이사회 · 이사 4명</span></div>
     <div class="vl" style="height:20px"></div>
     <div class="hl"></div>
-    <div class="d4"><div><div class="box"><b>교육이사</b><span>교육사업 기획·개발 및<br>전문성 관리</span></div></div><div><div class="box"><b>홍보이사</b><span>브랜드·대외홍보 및<br>소통(대외협력)</span></div></div><div><div class="box"><b>운영이사</b><span>사업 운영·관리 및<br>조직·재무 지원</span></div></div><div><div class="box"><b>기획이사</b><span>사업 기획·확장 및<br>정책·전략 수립</span></div></div></div>
+    <div class="d4"><div><div class="box"><b>교육이사</b><span>교육사업 기획·개발 및 <br>전문성 관리</span></div></div><div><div class="box"><b>홍보이사</b><span>브랜드·대외홍보 및 <br>소통(대외협력)</span></div></div><div><div class="box"><b>운영이사</b><span>사업 운영·관리 및 <br>조직·재무 지원</span></div></div><div><div class="box"><b>기획이사</b><span>사업 기획·확장 및 <br>정책·전략 수립</span></div></div></div>
   </div>
 </div></section>
 </main>
