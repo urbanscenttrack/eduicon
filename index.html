@@ -362,6 +362,15 @@ a.eq-kk[aria-disabled]{cursor:pointer}
 @media (max-width:900px){.eq-mbtn{display:grid}}
 @media (prefers-reduced-motion:reduce){.eq-mbar,.eq-mm,.eq-top{transition:none}}
 /* ===== /퀵메뉴 ===== */
+
+/* ===== 모바일: 기관별 교육 옆으로 넘기기 · 여백 줄이기 ===== */
+@media (max-width:600px){
+  .story,.num,.biz,.pt,.ct{padding-top:60px!important;padding-bottom:60px!important}
+  .field{padding-top:60px!important}.rev{padding-bottom:60px!important}
+  .fit{display:flex!important;flex-direction:row!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px!important;margin-right:-24px;padding-right:24px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .fit::-webkit-scrollbar{display:none}
+  .fit .ft{flex:0 0 84%!important;scroll-snap-align:start;min-width:0}
+}
 </style>
 </head>
 <body>
