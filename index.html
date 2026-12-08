@@ -419,6 +419,13 @@ br.mbr2{display:none}
 .rev .rband::before{background:linear-gradient(90deg,var(--warm),rgba(245,244,242,0))!important}
 .rev .rband::after{background:linear-gradient(270deg,var(--warm),rgba(245,244,242,0))!important}
 @media (max-width:600px){.rev{padding-top:84px!important}.field{padding-bottom:84px!important}}
+
+/* ===== 히어로 C안: 두 줄이 올라온 뒤 주황 ':' 한 번 강조 (PC만) ===== */
+@media (min-width:601px){
+  .hero h1 i{display:inline-block;transform-origin:50% 60%;animation:colonPop .75s cubic-bezier(.3,1.4,.5,1) 1.3s both}
+}
+@keyframes colonPop{0%{transform:scale(1);text-shadow:0 0 0 rgba(224,120,16,0)}45%{transform:scale(1.45);text-shadow:0 0 28px rgba(224,120,16,.65)}100%{transform:scale(1);text-shadow:0 0 0 rgba(224,120,16,0)}}
+@media (prefers-reduced-motion:reduce){.hero h1 i{animation:none}}
 </style>
 </head>
 <body>
