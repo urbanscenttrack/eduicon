@@ -227,6 +227,15 @@ body.eq-lock{overflow:hidden}
 @media (max-width:900px){.eq-mbtn{display:grid}}
 @media (prefers-reduced-motion:reduce){.eq-mbar,.eq-mm,.eq-top{transition:none}}
 /* ===== /퀵메뉴 ===== */
+/* ===== 캐릭터 ===== */
+.intro .phw{position:relative}
+.intro .phw .masc{position:absolute;right:40px;bottom:-24px;width:170px;z-index:2;filter:drop-shadow(0 14px 18px rgba(22,24,43,.25));pointer-events:none}
+.intro .phw .bub{position:absolute;right:225px;bottom:60px;z-index:2;margin:0;background:#fff;color:#202860;font-weight:700;font-size:16px;line-height:1.4;padding:12px 18px;border-radius:18px 18px 4px 18px;box-shadow:0 10px 24px -10px rgba(22,24,43,.35);white-space:nowrap}
+@media (max-width:600px){
+  .intro .phw .masc{width:92px;right:10px;bottom:-14px}
+  .intro .phw .bub{right:104px;bottom:28px;font-size:12px;padding:8px 12px;border-radius:14px 14px 4px 14px}
+}
+/* ===== /캐릭터 ===== */
 </style>
 </head>
 <body>
@@ -241,7 +250,11 @@ body.eq-lock{overflow:hidden}
 <section class="intro"><div class="wrap">
   <h1>사회연대경제 컨설팅</h1>
   <p class="one">사회적경제·공유경제 교육과 협동조합 설립·운영 코칭</p>
-  <div class="ph"><img src="assets/img/biz-5.jpg" alt="사회연대경제 컨설팅 교육 현장" style="object-position:50% 40%"></div>
+  <div class="phw">
+    <div class="ph"><img src="assets/img/biz-5.jpg" alt="사회연대경제 컨설팅 교육 현장" style="object-position:50% 40%"></div>
+    <img class="masc" src="assets/img/mascot.webp" alt="" aria-hidden="true">
+    <p class="bub">협동조합 설립부터 운영까지 함께해요</p>
+  </div>
   <nav class="tabs" aria-label="주요사업"><a href="program-1.html">경제·금융교육</a><a href="program-2.html">청소년 융합 및 사회참여 교육</a><a href="program-3.html">시니어를 위한 실버 교육</a><a href="program-4.html">평생교육아카데미</a><a href="program-5.html" aria-current="page">사회연대경제 컨설팅</a></nav>
 </div></section>
 
