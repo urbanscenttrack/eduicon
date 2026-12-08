@@ -6,47 +6,47 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.eduicon.kr/about.html</loc>
+    <loc>https://www.eduicon.kr/about</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.eduicon.kr/programs.html</loc>
+    <loc>https://www.eduicon.kr/programs</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.eduicon.kr/program-1.html</loc>
+    <loc>https://www.eduicon.kr/economy</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.eduicon.kr/program-2.html</loc>
+    <loc>https://www.eduicon.kr/youth</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.eduicon.kr/program-3.html</loc>
+    <loc>https://www.eduicon.kr/senior</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.eduicon.kr/program-4.html</loc>
+    <loc>https://www.eduicon.kr/academy</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.eduicon.kr/program-5.html</loc>
+    <loc>https://www.eduicon.kr/consulting</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.eduicon.kr/contact.html</loc>
+    <loc>https://www.eduicon.kr/contact</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.eduicon.kr/privacy.html</loc>
+    <loc>https://www.eduicon.kr/privacy</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
