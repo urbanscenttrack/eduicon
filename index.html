@@ -245,9 +245,12 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 
 
 
+
 /* ===== 퀵메뉴·모바일 메뉴 (공통) ===== */
 .fcta,.totop{display:none!important}
 .eq-side{position:fixed;right:24px;top:50%;transform:translateY(-50%);z-index:70;width:84px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.eq-side{opacity:0;visibility:hidden;transform:translate(16px,-50%);transition:opacity .35s,transform .35s,visibility .35s}.eq-side.show{opacity:1;visibility:visible;transform:translate(0,-50%)}
+.eq-side .eq-top{opacity:1;pointer-events:auto}
 .eq-logo{width:84px;height:84px;border-radius:50%;background:#fff;box-shadow:0 12px 30px -12px rgba(22,24,43,.3);display:grid;place-items:center;padding:14px}.eq-logo img{width:100%;height:auto}
 .eq-bar{width:76px;background:#202860;border-radius:40px;padding:8px 0;display:flex;flex-direction:column;align-items:center;box-shadow:0 18px 40px -14px rgba(32,40,96,.6)}
 .eq-bar i{width:28px;height:1px;background:rgba(255,255,255,.18)}
@@ -274,31 +277,6 @@ body.eq-lock{overflow:hidden}
 @media (max-width:1100px){.eq-side{display:none}.eq-mbar{display:flex}}
 @media (max-width:900px){.eq-mbtn{display:grid}}
 @media (prefers-reduced-motion:reduce){.eq-mbar,.eq-mm,.eq-top{transition:none}}
-
-/* ===== 모바일 미니멀 ===== */
-@media (max-width:600px){
-  h1,h2,.state p{text-wrap:balance}
-  .hero .tag{font-size:13px;letter-spacing:.02em}.hero h1{font-size:32px;line-height:1.3}.hero .cue{display:none}
-  .story,.num,.biz,.pt,.ct{padding:80px 0}.field{padding:80px 0 32px}.rev{padding:32px 0 80px}
-  .story h2{font-size:21px;line-height:1.55}.story .n b{font-size:44px}.story .n p{font-size:13px}
-  .story .msg{font-size:15px;color:rgba(255,255,255,.75)}
-  .num .lead,.biz .hd>p:not(.eye),.fhd .lead{display:none}
-  .num .row{display:block;margin-top:32px;border-top:1px solid #E7E8EC}
-  .num .card{display:flex!important;flex-direction:row;align-items:baseline;justify-content:space-between;background:none;box-shadow:none;border-radius:0;padding:22px 0!important;border-bottom:1px solid #E7E8EC}
-  .num .card p{display:none}.num .card h3{font-size:15px;font-weight:600;color:#4A5170}
-  .num .card b{margin-top:0;font-size:34px}.num .card b em{font-size:15px;top:2px}
-  .num .note{font-size:11px;margin-top:10px}
-  .biz .eye{display:none}
-  .fit{margin-top:32px;gap:12px}
-  .ft{background:#fff;border:1px solid #E7E8EC;border-radius:16px}.ft img{display:none}.ft::after{display:none}
-  .ft-h,.ft-h h3{color:#16182B}.ft-h{padding:20px 20px 4px}.ft-h small{color:#8A8E9C;font-size:12px}.ft-h h3{font-size:18px}
-  .ft ul{padding:0 20px 6px}.ft li a{color:#16182B;border-top:1px solid #F0F1F4;padding:14px 0}.ft li+li a{border-top:1px solid #F0F1F4}
-  .ft li a i{color:#E07810}.ft li a span{font-size:15px}.ft li a em{color:#8A8E9C;font-size:12px}
-  .fgrid{gap:22px 12px}.fcard .tg{font-size:11.5px}
-  .state{padding:56px 0}.state p{font-size:17px;line-height:1.6}
-  .pt .ci{background:none;width:112px;height:56px;padding:6px 10px}
-  .ct .card{box-shadow:none;border:1px solid #E7E8EC}
-}
 </style>
 </head>
 <body>
@@ -457,8 +435,8 @@ body.eq-lock{overflow:hidden}
 <div class="eq-mf"><a class="eq-big" href="contact.html">우리 기관 맞춤 교육 문의하기</a><p class="eq-sla">접수된 문의는 1영업일 이내에 회신드립니다.</p>
 <div class="eq-row"><a href="https://cafe.naver.com/eduicon1004" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8.5" r="3.2"/><path d="M3 19c0-3.3 2.7-5.6 6-5.6s6 2.3 6 5.6"/><path d="M15.5 5.6a3 3 0 0 1 0 5.8M17.5 13.8c2 .6 3.5 2.6 3.5 5.2"/></svg>네이버 카페</a><a href="mailto:eduicon1004@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6 8.5-6"/></svg>메일</a></div></div></div>
 <script>
-(function(){var tp=document.querySelectorAll('.eq-top,.eq-top2'),mb=document.querySelector('.eq-mbar'),sd=document.querySelector('.eq-side .eq-top');
-function f(){var y=scrollY>240;if(sd)sd.classList.toggle('show',y);if(mb)mb.classList.toggle('show',y)}
+(function(){var tp=document.querySelectorAll('.eq-top,.eq-top2'),mb=document.querySelector('.eq-mbar'),sd=document.querySelector('.eq-side'),hero=document.querySelector('.hero');
+function f(){var lim=hero?hero.offsetHeight-120:240,y=scrollY>lim;if(sd)sd.classList.toggle('show',y);if(mb)mb.classList.toggle('show',y)}
 addEventListener('scroll',f,{passive:true});f();
 [].forEach.call(tp,function(a){a.addEventListener('click',function(e){e.preventDefault();scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})})});
 var btn=document.querySelector('.eq-mbtn'),mm=document.getElementById('eqmm');if(!btn||!mm)return;var cl=mm.querySelector('.eq-close');
