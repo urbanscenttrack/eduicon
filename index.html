@@ -18,7 +18,13 @@ img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{fon
 .hdr .wrap{height:100%;display:flex;align-items:center;justify-content:space-between}
 .hdr img{height:26px;transform:translateY(-2px)}
 .hdr nav{display:flex;gap:44px;font-size:15px;font-weight:600;color:#8A8E9C}
-.hdr nav a:first-child{color:var(--ink)}.hdr nav a:hover{color:var(--ink)}
+.hdr nav{align-items:center}.hdr nav a:hover{color:var(--ink)}
+
+.dd{position:relative;height:72px;display:flex;align-items:center}
+.ddm{position:absolute;top:64px;left:50%;transform:translate(-50%,6px);min-width:236px;background:#fff;border:1px solid #E3E6EE;border-radius:14px;padding:8px;box-shadow:0 18px 40px -18px rgba(22,24,43,.25);opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility .2s}
+.dd:hover .ddm,.dd:focus-within .ddm{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.ddm a{display:block;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;color:#4A5170;white-space:nowrap}
+.ddm a:hover{background:#F4F6F9;color:#16182B}
 
 /* 1. 히어로 */
 .hero{position:relative;height:100svh;min-height:640px;overflow:hidden;background:#111}
@@ -141,11 +147,12 @@ img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{fon
 .ct .card{background:rgba(255,255,255,.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.9);border-radius:28px;padding:40px;box-shadow:0 24px 60px -28px rgba(160,80,10,.35)}
 .ct .card .h{font-size:15px;color:#8A8E9C}
 .ct .card .tel{display:block;margin-top:8px;font-size:38px;font-weight:800;letter-spacing:-.02em;color:var(--ink)}
-.ct .card .mail{display:block;margin-top:6px;font-size:17px;color:var(--ink2)}
+.ct .card .mail{display:block;margin-top:10px;font-size:24px;font-weight:700;letter-spacing:-.01em;color:var(--ink)}
 .ct .card .btn{margin-top:28px;height:60px;border-radius:16px;background:var(--ink);color:#fff;font-size:17px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:8px;transition:background .2s}
 .ct .card .btn:hover{background:var(--navy)}
 footer{background:#fff;border-top:1px solid var(--line);color:#8A8E9C;font-size:13px;line-height:1.9;padding:44px 0}
 footer b{color:var(--ink)}
+footer .pp{color:var(--navy);font-weight:800}
 
 /* 하단 고정 문의 버튼 + TOP */
 .fcta{position:fixed;left:50%;bottom:28px;z-index:60;transform:translate(-50%,140%);height:68px;padding:0 64px;border-radius:999px;background:var(--navy);color:#fff;font-size:20px;font-weight:700;display:flex;align-items:center;box-shadow:0 14px 36px -10px rgba(32,40,96,.55);transition:transform .45s cubic-bezier(.2,.8,.2,1),background .2s;white-space:nowrap}
@@ -200,7 +207,7 @@ footer b{color:var(--ink)}
   .rev .track{margin-top:20px;gap:8px}.rev figure{width:220px;min-height:0;padding:16px 16px 14px;border-radius:14px}.rev figure .q{width:16px;height:16px;margin-bottom:8px}.rev figure h3{font-size:14px;line-height:1.45}.rev figure p{font-size:12.5px;line-height:1.6;margin-top:6px}.rev figure small{font-size:11.5px;padding-top:12px;gap:6px}.rev figure small::before{width:5px;height:5px}
   .state p{font-size:18px}.state p br{display:none}
   .pt .band{margin-top:24px}.ptrack{gap:8px}.ptrack.back{margin-top:8px}.pt .ci{width:104px;height:52px;border-radius:10px;padding:8px 10px}.pt .ci img{max-height:28px}
-  .ct .wrap{gap:28px}.ct .card{padding:24px;border-radius:20px}.ct .card .h{font-size:13px}.ct .card .tel{font-size:24px}.ct .card .mail{font-size:15px}.ct .card .btn{margin-top:20px;height:50px;font-size:15px;border-radius:14px}
+  .ct .wrap{gap:28px}.ct .card{padding:24px;border-radius:20px}.ct .card .h{font-size:13px}.ct .card .tel{font-size:24px}.ct .card .mail{font-size:19px}.ct .card .btn{margin-top:20px;height:50px;font-size:15px;border-radius:14px}
   .ct .mark{width:220px;right:-70px;opacity:.06}
   footer{font-size:12px;padding:32px 0 96px}
   .fcta{height:52px;padding:0 24px;font-size:15px}
@@ -212,7 +219,7 @@ footer b{color:var(--ink)}
 
 <header class="hdr"><div class="wrap">
   <a href="#"><img src="assets/img/logo-wide.png" alt="에듀이콘 사회적협동조합"></a>
-  <nav aria-label="주 메뉴"><a href="about.html">조합소개</a><a href="#biz">주요사업</a><a href="#field">교육현장</a><a href="#contact">교육문의</a></nav>
+  <nav aria-label="주 메뉴"><a href="about.html">조합소개</a><div class="dd"><a href="programs.html">주요사업</a><div class="ddm"><a href="program-1.html">경제·금융교육</a><a href="program-2.html">청소년 융합 및 사회참여 교육</a><a href="program-3.html">시니어를 위한 실버 교육</a><a href="program-4.html">평생교육아카데미</a><a href="program-5.html">사회연대경제 컨설팅</a></div></div><a href="#field">교육현장</a><a href="contact.html">교육문의</a></nav>
 </div></header>
 
 <!-- 1. 히어로 -->
@@ -250,7 +257,7 @@ footer b{color:var(--ink)}
       <div class="card rv" style="--d:0s"><h4>참여 연인원</h4><p>교육에 참여한 총 인원</p><b><span data-count="732">732</span><em>명</em></b></div>
       <div class="card rv" style="--d:.12s"><h4>교육 학급</h4><p>학교·기관별 운영 학급</p><b><span data-count="35">35</span><em>개</em></b></div>
       <div class="card rv" style="--d:.24s"><h4>누적 교육</h4><p>기관별 총 차시 합계</p><b><span data-count="272">272</span><em>차시</em></b></div>
-      <div class="card rv" style="--d:.36s"><h4>함께 한 기관·학교</h4><p>기관 10곳 · 학교 7곳</p><b><span data-count="17">17</span><em>곳</em></b></div>
+      <div class="card rv" style="--d:.36s"><h4>함께 한 기관·학교</h4><p>교육을 함께한 기관과 학교</p><b><span data-count="17">17</span><em>곳</em></b></div>
     </div>
     <p class="note">2026년 기준</p>
   </div>
@@ -311,16 +318,15 @@ footer b{color:var(--ink)}
   <div class="wrap">
     <div class="rv"><h2 id="ct-h">우리 기관에 맞는 교육,<br>함께 이야기해 보세요<i>.</i></h2><p class="lead">교육 대상과 주제, 희망 일정을 알려주시면<br>교육 방향을 함께 정해 드립니다.</p></div>
     <div class="card rv" style="--d:.15s">
-      <p class="h">평일 10:00 – 17:00 상담</p>
-      <a class="tel" href="tel:010-7477-3551">010-7477-3551</a>
+      <p class="h">평일 09:00 – 18:00 상담</p>
       <a class="mail" href="mailto:eduicon1004@naver.com">eduicon1004@naver.com</a>
-      <a class="btn" href="tel:010-7477-3551">맞춤교육 문의하기 <span aria-hidden="true">→</span></a>
+      <a class="btn" href="contact.html">맞춤교육 문의하기 <span aria-hidden="true">→</span></a>
     </div>
   </div>
 </section>
-<footer><div class="wrap"><b>에듀이콘 사회적협동조합</b><br>경기도 수원시 효원로 1, 사회혁신공간 팔로우 604호 · 010-7477-3551 · eduicon1004@naver.com<br>© 에듀이콘 사회적협동조합. All rights reserved.</div></footer>
+<footer><div class="wrap"><b>에듀이콘 사회적협동조합</b> · 사업자등록번호 616-82-29486<br>경기도 수원시 효원로 1, 사회혁신공간 팔로우 604호 · eduicon1004@naver.com<br><a class="pp" href="privacy.html">개인정보처리방침</a> · © 에듀이콘 사회적협동조합. All rights reserved.</div></footer>
 
-<a class="fcta" id="fcta" href="#contact">우리 기관 맞춤 교육 문의하기</a>
+<a class="fcta" id="fcta" href="contact.html">우리 기관 맞춤 교육 문의하기</a>
 <a class="totop" href="#" aria-label="맨 위로"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></a>
 
 <script>

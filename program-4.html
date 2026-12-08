@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>평생교육아카데미 · 주요사업 | 에듀이콘 사회적협동조합</title>
+<meta name="description" content="강사양성 아카데미 운영을 위한 전문 인력 육성">
+<link rel="icon" href="assets/img/logo-mark.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<style>
+:root{--ink:#16182B;--ink2:#4A5170;--muted:#8A8E9C;--line:#E7E8EC;--soft:#F4F6F9;--soft-line:#E3E6EE;--navy:#202860;--max:1180px}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{font-family:'Pretendard Variable',Pretendard,-apple-system,sans-serif;color:var(--ink);background:#fff;letter-spacing:-.02em;word-break:keep-all;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}ul{list-style:none}
+.wrap{width:min(var(--max),100% - 48px);margin-inline:auto}
+/* 헤더 (메인과 동일 + 주요사업 드롭다운) */
+.hdr{position:fixed;inset:0 0 auto;z-index:50;height:72px;background:#fff;border-bottom:1px solid var(--line)}
+.hdr .wrap{height:100%;display:flex;align-items:center;justify-content:space-between}
+.hdr img{height:26px;transform:translateY(-2px)}
+.hdr nav{display:flex;align-items:center;gap:44px;font-size:15px;font-weight:600;color:var(--muted)}
+.hdr nav a:hover,.hdr nav a[aria-current]{color:var(--ink)}
+.dd{position:relative;height:72px;display:flex;align-items:center}
+.ddm{position:absolute;top:64px;left:50%;transform:translate(-50%,6px);min-width:236px;background:#fff;border:1px solid var(--soft-line);border-radius:14px;padding:8px;box-shadow:0 18px 40px -18px rgba(22,24,43,.25);opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility .2s}
+.dd:hover .ddm,.dd:focus-within .ddm{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.ddm a{display:block;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;color:var(--ink2);white-space:nowrap}
+.ddm a:hover,.ddm a[aria-current]{background:var(--soft);color:var(--ink)}
+main{padding-top:72px}
+/* 페이지 머리 */
+.intro{padding:80px 0 0;text-align:center;border-bottom:1px solid var(--soft-line)}
+.intro.plain{padding:80px 0 72px}
+.intro h1{font-size:48px;line-height:1.3;font-weight:800;letter-spacing:-.045em}
+.intro .one{margin-top:14px;font-size:18px;line-height:1.6;color:var(--ink2)}
+.intro .ph{margin-top:44px;border-radius:24px;overflow:hidden;height:380px}.intro .ph img{width:100%;height:100%;object-fit:cover}
+.tabs{margin-top:44px;display:flex;justify-content:center;gap:8px 36px;font-size:16px;font-weight:700;color:var(--muted)}
+.tabs a{padding:0 2px 16px;border-bottom:3px solid transparent;white-space:nowrap}.tabs a:hover{color:var(--ink)}
+.tabs a[aria-current]{color:var(--ink);border-color:var(--navy)}
+/* 본문 섹션 */
+.sec{background:var(--soft);padding:120px 0}
+.sh{text-align:center;margin-bottom:56px}.sh h2{font-size:36px;line-height:1.4;font-weight:800;letter-spacing:-.045em}.sh p{margin-top:12px;font-size:17px;line-height:1.7;color:var(--ink2)}
+.card{background:#fff;border:1px solid var(--soft-line);border-radius:20px;padding:32px 36px}
+.lab{font-size:15px;font-weight:800;color:var(--navy)}
+.ct{margin-top:6px;font-size:22px;line-height:1.4;font-weight:800;letter-spacing:-.04em}
+.it{padding:18px 0}.it+.it{border-top:1px solid #EEF0F4}
+.it .t{font-size:18px;line-height:1.5;font-weight:700;letter-spacing:-.03em}
+.it .d{margin-top:4px;font-size:16px;line-height:1.7;color:var(--ink2)}
+.it .d.only{margin-top:0;color:var(--ink);font-weight:500}
+.chips{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}.chips span{padding:6px 14px;border-radius:999px;background:#F1F3F8;font-size:14px;color:var(--ink2)}
+.goal{margin-top:24px;display:flex;gap:40px;align-items:center}.goal .lab{flex:none}
+.goal ul{display:flex;flex-wrap:wrap;gap:8px 36px;font-size:16px;font-weight:600}
+.goal li::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--navy);margin-right:10px;vertical-align:middle}
+.grp{margin-bottom:20px;font-size:18px;font-weight:800;color:var(--navy);letter-spacing:-.03em}
+.dg{display:block;margin:0 auto;max-width:100%;height:auto}
+.dg text{font-family:'Pretendard Variable',Pretendard,-apple-system,sans-serif}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+/* 01 생애주기 */
+.tl{position:relative}.tl::before{content:"";position:absolute;left:8px;right:0;top:13px;height:2px;background:linear-gradient(90deg,var(--navy),#C9CEDC)}
+.tl .cols{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.tl .col{display:flex;flex-direction:column}.tl .dot{height:28px;display:flex;align-items:center}
+.tl .dot i{width:16px;height:16px;border-radius:50%;background:var(--navy);box-shadow:0 0 0 6px var(--soft)}
+.tl .lab{margin-top:20px}.tl .card{flex:1;margin-top:20px;padding:14px 32px}
+.row3{padding:32px 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.row3>div{padding:0 32px}.row3>div+div{border-left:1px solid #EEF0F4}
+.row3 .t{font-size:18px;line-height:1.5;font-weight:700;letter-spacing:-.03em}.row3 .d{margin-top:4px;font-size:16px;line-height:1.7;color:var(--ink2)}
+/* 02 */
+.yo{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px}
+.yo .side{display:flex;flex-direction:column}.yo .side .mid{margin:auto 0;padding:40px 0}
+/* 03 */
+.sn{display:grid;grid-template-columns:1fr 1fr;gap:24px}.sn .vis{display:flex;align-items:center;justify-content:center}.sn .stack{display:grid;gap:24px}
+/* 04 */
+.hubm{display:none}
+/* 05 */
+.stage{display:flex}.stage div{flex:1;padding:20px 0;text-align:center;font-size:18px;font-weight:800;background:#EEF1F8}
+.stage div:first-child{border-radius:14px 0 0 14px}.stage div:last-child{border-radius:0 14px 14px 0}.stage div+div{border-left:2px solid #fff}
+.span{margin-top:10px;display:flex}.span>div{padding:0 8px;text-align:center}.span .br{height:16px;border:2px solid var(--navy);border-top:none;border-radius:0 0 12px 12px;margin-bottom:20px}
+.span .d{margin-top:6px;font-size:16px;line-height:1.7;color:var(--ink2)}
+/* 목록 */
+.brow{display:grid;grid-template-columns:280px minmax(0,1fr) auto;gap:40px;align-items:center;padding:32px 0}.brow+.brow{border-top:1px solid #EEF0F4}
+.brow .bph{border-radius:16px;overflow:hidden;aspect-ratio:4/3}.brow .bph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.brow:hover .bph img{transform:scale(1.04)}
+.brow .bt{margin-top:6px;font-size:26px;line-height:1.4;font-weight:800;letter-spacing:-.04em}
+.brow .bl{margin-top:14px;display:grid;gap:4px;font-size:16px;line-height:1.7;color:var(--ink2)}
+.brow .bl li::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--muted);margin-right:10px;vertical-align:middle}
+.brow .more{font-size:15px;font-weight:700;color:var(--navy);white-space:nowrap}
+.brow:hover .bt{color:var(--navy)}
+.ops{margin-top:120px}
+.card.big{padding:44px}.card.lst{padding:8px 40px}
+/* 푸터·고정 버튼 (메인과 동일) */
+footer{background:#fff;border-top:1px solid var(--line);color:var(--muted);font-size:13px;line-height:1.9;padding:44px 0}footer b{color:var(--ink)}
+footer .pp{color:var(--navy);font-weight:800}
+.fcta{position:fixed;left:50%;bottom:28px;z-index:60;transform:translate(-50%,140%);height:68px;padding:0 64px;border-radius:999px;background:var(--navy);color:#fff;font-size:20px;font-weight:700;display:flex;align-items:center;box-shadow:0 14px 36px -10px rgba(32,40,96,.55);transition:transform .45s cubic-bezier(.2,.8,.2,1),background .2s;white-space:nowrap}
+.fcta.show{transform:translate(-50%,0)}.fcta:hover{background:#2C3680}
+.totop{position:fixed;right:24px;bottom:34px;z-index:60;width:56px;height:56px;border-radius:50%;background:#fff;border:1px solid var(--line);box-shadow:0 8px 24px rgba(22,24,43,.12);display:grid;place-items:center;color:var(--ink);opacity:0;pointer-events:none;transition:opacity .3s}
+.totop.show{opacity:1;pointer-events:auto}.totop svg{width:22px;height:22px}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
+@media (max-width:900px){
+  .hdr nav{display:none}
+  .tabs{justify-content:flex-start;overflow-x:auto;padding:0 24px;margin-inline:-24px;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}
+  .tl::before{display:none}.tl .cols{grid-template-columns:1fr;gap:32px}.tl .dot{display:none}.tl .lab{margin-top:0}
+  .row3{grid-template-columns:1fr;padding:8px 0}.row3>div{padding:18px 28px}.row3>div+div{border-left:0;border-top:1px solid #EEF0F4}
+  .yo,.sn,.g2{grid-template-columns:1fr}
+  .goal{flex-direction:column;align-items:flex-start;gap:14px}.goal ul{flex-direction:column}
+  .hubd{display:none}.hubm{display:flex}
+  .brow{grid-template-columns:200px minmax(0,1fr);gap:24px}.brow .more{display:none}
+  .totop{display:none}
+  .fcta{height:56px;padding:0 28px;font-size:16px;bottom:16px}
+}
+@media (max-width:600px){
+  /* 모바일: 메인·조합소개와 같은 작은 글자 단계 (제목 24 · 섹션 22 · 본문 14 · 보조 12) */
+  .hdr{height:58px}.hdr img{height:19px;transform:translateY(-1px)}main{padding-top:58px}
+  .intro{padding:40px 0 0}.intro.plain{padding:40px 0 40px}
+  .intro h1{font-size:24px}.intro .one{margin-top:8px;font-size:15px}
+  .intro .ph{margin-top:24px;height:200px;border-radius:16px}
+  .tabs{margin-top:24px;gap:0 20px;font-size:14px}.tabs a{padding-bottom:12px;border-bottom-width:2px}
+  .sec{padding:56px 0}.sh{margin-bottom:28px}.sh h2{font-size:22px}.sh p{margin-top:8px;font-size:14px}
+  .card{padding:20px;border-radius:16px}
+  .lab{font-size:12px}.ct{font-size:17px;margin-top:4px}
+  .it{padding:12px 0}.it .t{font-size:15px}.it .d{font-size:14px;margin-top:2px}
+  .chips{margin-top:8px;gap:4px}.chips span{font-size:12px;padding:4px 10px}
+  .goal{margin-top:12px}.goal ul{font-size:14px;gap:6px}
+  .grp{font-size:15px;margin-bottom:12px}
+  .tl .cols{gap:24px}.tl .card{margin-top:10px;padding:6px 20px}
+  .row3>div{padding:12px 20px}.row3 .t{font-size:15px}.row3 .d{font-size:14px}
+  .yo,.sn,.g2{gap:12px}.sn .stack{gap:12px}.yo .side .mid{padding:24px 0}
+  .stage div{font-size:14px;padding:14px 0}.span{flex-direction:column;gap:20px}.span>div{flex:none!important}.span .br{display:none}.span .d{font-size:14px}
+  .brow{grid-template-columns:96px minmax(0,1fr);gap:14px;padding:18px 0;align-items:start}.brow .bph{border-radius:10px}
+  .brow .bt{font-size:17px;margin-top:2px}.brow .bl{margin-top:6px;font-size:13px;gap:2px}
+  .ops{margin-top:56px}.card.big{padding:24px 16px}.card.lst{padding:4px 16px}
+  footer{font-size:12px;padding:32px 0 96px}
+  .fcta{height:52px;padding:0 24px;font-size:15px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header class="hdr"><div class="wrap">
+  <a href="index.html"><img src="assets/img/logo-wide.png" alt="에듀이콘 사회적협동조합"></a>
+  <nav aria-label="주 메뉴"><a href="about.html">조합소개</a><div class="dd"><a href="programs.html" aria-current="page">주요사업</a><div class="ddm"><a href="program-1.html">경제·금융교육</a><a href="program-2.html">청소년 융합 및 사회참여 교육</a><a href="program-3.html">시니어를 위한 실버 교육</a><a href="program-4.html" aria-current="page">평생교육아카데미</a><a href="program-5.html">사회연대경제 컨설팅</a></div></div><a href="index.html#field">교육현장</a><a href="contact.html">교육문의</a></nav>
+</div></header>
+
+<main>
+<section class="intro"><div class="wrap">
+  <h1>평생교육아카데미</h1>
+  <p class="one">강사양성 아카데미 운영을 위한 전문 인력 육성</p>
+  <div class="ph"><img src="assets/img/biz-4.jpg" alt="평생교육아카데미 교육 현장" style="object-position:50% 40%"></div>
+  <nav class="tabs" aria-label="주요사업"><a href="program-1.html">경제·금융교육</a><a href="program-2.html">청소년 융합 및 사회참여 교육</a><a href="program-3.html">시니어를 위한 실버 교육</a><a href="program-4.html" aria-current="page">평생교육아카데미</a><a href="program-5.html">사회연대경제 컨설팅</a></nav>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="sh rv"><h2>프로그램 구성</h2><p>가르치는 사람과 배우는 사람, 양쪽을 함께 키웁니다.</p></div>
+  <div class="card rv big"><svg class="dg hubd" width="1000" height="200" viewBox="0 0 1000 200" role="img" aria-label="평생교육아카데미는 전문강사를 양성하고 성인 학습자의 학습을 돕습니다">
+<line x1="236" y1="100" x2="404" y2="100" stroke="#202860" stroke-width="2"/><line x1="596" y1="100" x2="764" y2="100" stroke="#202860" stroke-width="2"/>
+<circle cx="500" cy="100" r="92" fill="#202860"/><g font-size="20" font-weight="800" fill="#FFFFFF" text-anchor="middle"><text x="500" y="95">평생교육</text><text x="500" y="121">아카데미</text></g>
+<rect x="40" y="56" width="196" height="88" rx="44" fill="#FFFFFF" stroke="#202860" stroke-width="1.5"/><rect x="764" y="56" width="196" height="88" rx="44" fill="#FFFFFF" stroke="#202860" stroke-width="1.5"/>
+<g font-size="18" font-weight="800" fill="#16182B" text-anchor="middle"><text x="138" y="96">전문강사</text><text x="862" y="96">성인 학습자</text></g>
+<g font-size="14" fill="#6A7088" text-anchor="middle"><text x="138" y="120">가르치는 사람</text><text x="862" y="120">배우는 사람</text></g>
+<g font-size="14" font-weight="700" fill="#202860" text-anchor="middle"><text x="320" y="86">양성</text><text x="680" y="86">학습</text></g></svg><svg class="dg hubm" width="300" height="280" viewBox="0 0 300 280" role="img" aria-label="평생교육아카데미는 전문강사를 양성하고 성인 학습자의 학습을 돕습니다">
+<line x1="150" y1="150" x2="70" y2="214" stroke="#202860" stroke-width="2"/><line x1="150" y1="150" x2="230" y2="214" stroke="#202860" stroke-width="2"/>
+<circle cx="150" cy="80" r="70" fill="#202860"/><g font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle"><text x="150" y="76">평생교육</text><text x="150" y="98">아카데미</text></g>
+<rect x="4" y="210" width="132" height="64" rx="32" fill="#FFFFFF" stroke="#202860" stroke-width="1.5"/><rect x="164" y="210" width="132" height="64" rx="32" fill="#FFFFFF" stroke="#202860" stroke-width="1.5"/>
+<g font-size="15" font-weight="800" fill="#16182B" text-anchor="middle"><text x="70" y="240">전문강사</text><text x="230" y="240">성인 학습자</text></g>
+<g font-size="12" fill="#6A7088" text-anchor="middle"><text x="70" y="259">가르치는 사람</text><text x="230" y="259">배우는 사람</text></g></svg></div>
+  <div class="g2" style="margin-top:24px">
+    <div class="card rv"><p class="lab">01 · 가르치는 사람</p><p class="ct">강사 양성 아카데미</p><div style="margin-top:8px"><div class="it"><p class="d only">실무 중심의 분야별 전문강사 양성</p></div><div class="it"><p class="d only">강사의 전문성과 대응력 향상 프로그램 운영</p></div></div></div>
+    <div class="card rv"><p class="lab">02 · 배우는 사람</p><p class="ct">평생교육 아카데미</p><div style="margin-top:8px"><div class="it"><p class="d only">실용적 주제를 중심으로 성인 대상 평생학습 프로그램 운영</p></div></div></div>
+  </div>
+  <div class="card goal rv"><p class="lab">사업 목표</p><ul><li>강사양성 아카데미 운영을 위한 전문 인력 육성</li></ul></div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><b>에듀이콘 사회적협동조합</b> · 사업자등록번호 616-82-29486<br>경기도 수원시 효원로 1, 사회혁신공간 팔로우 604호 · eduicon1004@naver.com<br><a class="pp" href="privacy.html">개인정보처리방침</a> · © 에듀이콘 사회적협동조합. All rights reserved.</div></footer>
+
+<a class="fcta" id="fcta" href="contact.html?biz=4">우리 기관 맞춤 교육 문의하기</a>
+<a class="totop" href="#" aria-label="맨 위로"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></a>
+
+<script>
+(function(){
+  var rv=[].slice.call(document.querySelectorAll('.rv'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+    rv.forEach(function(el){io.observe(el)});
+  } else rv.forEach(function(el){el.classList.add('in')});
+  var fcta=document.getElementById('fcta'),top=document.querySelector('.totop');
+  function onScroll(){var past=scrollY>240,atEnd=innerHeight+scrollY>=document.body.scrollHeight-120;fcta.classList.toggle('show',past&&!atEnd);top.classList.toggle('show',past)}
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+  var t=document.querySelector('.tabs [aria-current]');if(t&&t.scrollIntoView&&innerWidth<900){t.parentNode.scrollLeft=t.offsetLeft-24}
+})();
+</script>
+</body>
+</html>

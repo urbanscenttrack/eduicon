@@ -18,7 +18,14 @@ img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
 .hdr .wrap{height:100%;display:flex;align-items:center;justify-content:space-between}
 .hdr img{height:26px;transform:translateY(-2px)}
 .hdr nav{display:flex;gap:44px;font-size:15px;font-weight:600;color:var(--muted)}
+.hdr nav{align-items:center}
 .hdr nav a:hover,.hdr nav a[aria-current]{color:var(--ink)}
+.dd{position:relative;height:72px;display:flex;align-items:center}
+.ddm{position:absolute;top:64px;left:50%;transform:translate(-50%,6px);min-width:236px;background:#fff;border:1px solid #E3E6EE;border-radius:14px;padding:8px;box-shadow:0 18px 40px -18px rgba(22,24,43,.25);opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility .2s}
+.dd:hover .ddm,.dd:focus-within .ddm{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.ddm a{display:block;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;color:#4A5170;white-space:nowrap}
+.ddm a:hover{background:#F4F6F9;color:#16182B}
+
 main{padding-top:72px}
 
 /* 1. 소개 */
@@ -77,6 +84,7 @@ main{padding-top:72px}
 /* 푸터 (메인과 동일) */
 footer{background:#fff;border-top:1px solid var(--line);color:var(--muted);font-size:13px;line-height:1.9;padding:44px 0}
 footer b{color:var(--ink)}
+footer .pp{color:var(--navy);font-weight:800}
 
 /* 하단 고정 문의 버튼 + TOP (메인과 동일) */
 .fcta{position:fixed;left:50%;bottom:28px;z-index:60;transform:translate(-50%,140%);height:68px;padding:0 64px;border-radius:999px;background:var(--navy);color:#fff;font-size:20px;font-weight:700;display:flex;align-items:center;box-shadow:0 14px 36px -10px rgba(32,40,96,.55);transition:transform .45s cubic-bezier(.2,.8,.2,1),background .2s;white-space:nowrap}
@@ -130,7 +138,7 @@ footer b{color:var(--ink)}
 
 <header class="hdr"><div class="wrap">
   <a href="index.html"><img src="assets/img/logo-wide.png" alt="에듀이콘 사회적협동조합"></a>
-  <nav aria-label="주 메뉴"><a href="about.html" aria-current="page">조합소개</a><a href="index.html#biz">주요사업</a><a href="index.html#field">교육현장</a><a href="index.html#contact">교육문의</a></nav>
+  <nav aria-label="주 메뉴"><a href="about.html" aria-current="page">조합소개</a><div class="dd"><a href="programs.html">주요사업</a><div class="ddm"><a href="program-1.html">경제·금융교육</a><a href="program-2.html">청소년 융합 및 사회참여 교육</a><a href="program-3.html">시니어를 위한 실버 교육</a><a href="program-4.html">평생교육아카데미</a><a href="program-5.html">사회연대경제 컨설팅</a></div></div><a href="index.html#field">교육현장</a><a href="contact.html">교육문의</a></nav>
 </div></header>
 
 <main>
@@ -199,9 +207,9 @@ footer b{color:var(--ink)}
 </div></section>
 </main>
 
-<footer><div class="wrap"><b>에듀이콘 사회적협동조합</b><br>경기도 수원시 효원로 1, 사회혁신공간 팔로우 604호 · 010-7477-3551 · eduicon1004@naver.com<br>© 에듀이콘 사회적협동조합. All rights reserved.</div></footer>
+<footer><div class="wrap"><b>에듀이콘 사회적협동조합</b> · 사업자등록번호 616-82-29486<br>경기도 수원시 효원로 1, 사회혁신공간 팔로우 604호 · eduicon1004@naver.com<br><a class="pp" href="privacy.html">개인정보처리방침</a> · © 에듀이콘 사회적협동조합. All rights reserved.</div></footer>
 
-<a class="fcta" id="fcta" href="index.html#contact">우리 기관 맞춤 교육 문의하기</a>
+<a class="fcta" id="fcta" href="contact.html">우리 기관 맞춤 교육 문의하기</a>
 <a class="totop" href="#" aria-label="맨 위로"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></a>
 
 <script>
