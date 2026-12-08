@@ -397,7 +397,7 @@ a.eq-kk[aria-disabled]{cursor:pointer}
 @media (max-width:600px){
   .ct .masc{display:none!important}
   .ct-tt{position:relative}
-  .ct-tt h2{padding-right:100px}
+  .ct-tt h2,.ct-tt .lead{padding-right:100px}
   .masc-m{display:block;position:absolute;right:-4px;width:100px;height:auto;transform:rotate(6deg);pointer-events:none}
   .ct{padding-bottom:84px!important}
 }
@@ -583,7 +583,7 @@ addEventListener('keydown',function(e){if(e.key==='Escape'&&mm.classList.contain
 <!-- /퀵메뉴 -->
 <script>
 (function(){var m=document.querySelector('.masc-m'),h=document.getElementById('ct-h');if(!m||!h)return;
-function f(){m.style.top=(h.offsetTop+h.offsetHeight/2-m.offsetHeight/2)+'px'}
+function f(){var t=m.parentNode,l=t.querySelector('.lead'),b=l?l.offsetTop+l.offsetHeight:h.offsetTop+h.offsetHeight;m.style.top=((h.offsetTop+b)/2-m.offsetHeight/2)+'px'}
 if(m.complete)f();else m.addEventListener('load',f);addEventListener('resize',f)})();
 </script>
 </body>
