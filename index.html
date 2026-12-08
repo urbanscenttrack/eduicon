@@ -140,7 +140,8 @@ img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{fon
 .rev{padding:80px 0 160px;overflow:hidden}
 .rev .track{display:flex;gap:20px;width:max-content;margin-top:56px;animation:mq 70s linear infinite}
 @keyframes mq{to{transform:translateX(-50%)}}
-.rev .rband{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.rev .rband{position:relative;overflow:hidden}.rev .rband::before,.rev .rband::after{content:"";position:absolute;top:0;bottom:0;width:10%;z-index:2;pointer-events:none}.rev .rband::before{left:0;background:linear-gradient(90deg,#fff,rgba(255,255,255,0))}.rev .rband::after{right:0;background:linear-gradient(270deg,#fff,rgba(255,255,255,0))}
+.rev .track,.ptrack{will-change:transform;backface-visibility:hidden;-webkit-backface-visibility:hidden}
 .rev figure{flex:none;width:400px;border-radius:24px;background:var(--warm);padding:40px;display:flex;flex-direction:column;min-height:280px}
 .rev figure .q{width:32px;height:32px;color:var(--orange);margin-bottom:20px}
 .rev figure h3{font-size:22px;line-height:1.45;font-weight:700}
