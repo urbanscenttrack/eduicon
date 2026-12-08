@@ -391,6 +391,16 @@ a.eq-kk[aria-disabled]{cursor:pointer}
   .rev figure h3{font-size:15px!important}.rev figure p{font-size:13px!important;line-height:1.65!important}
   .pt .band{margin-top:32px!important}
 }
+
+/* ===== 문의 영역 곰돌이: 모바일은 제목 옆 ===== */
+.masc-m{display:none}
+@media (max-width:600px){
+  .ct .masc{display:none!important}
+  .ct-tt{position:relative}
+  .ct-tt h2{padding-right:100px}
+  .masc-m{display:block;position:absolute;right:-4px;width:100px;height:auto;transform:rotate(6deg);pointer-events:none}
+  .ct{padding-bottom:84px!important}
+}
 </style>
 </head>
 <body>
@@ -496,7 +506,7 @@ a.eq-kk[aria-disabled]{cursor:pointer}
 <section class="ct" id="contact" aria-labelledby="ct-h">
   <img class="masc" src="assets/img/mascot.webp" alt="" aria-hidden="true">
   <div class="wrap">
-    <div class="rv"><h2 id="ct-h">우리 기관에 맞는 교육,<br>함께 이야기해 보세요<i>.</i></h2><p class="lead">교육 대상과 주제, 희망 일정을 알려주시면<br class="mbr"> 교육 방향을 함께 정해 드립니다.</p></div>
+    <div class="rv ct-tt"><img class="masc-m" src="assets/img/mascot.webp" alt="" aria-hidden="true"><h2 id="ct-h">우리 기관에 맞는 교육,<br>함께 이야기해 보세요<i>.</i></h2><p class="lead">교육 대상과 주제, 희망 일정을 알려주시면<br class="mbr"> 교육 방향을 함께 정해 드립니다.</p></div>
     <div class="cardw">
       <img class="sym" src="assets/img/logo-symbol.png" alt="" aria-hidden="true">
       <div class="card rv" style="--d:.15s">
@@ -571,5 +581,10 @@ addEventListener('keydown',function(e){if(e.key==='Escape'&&mm.classList.contain
 })();
 </script>
 <!-- /퀵메뉴 -->
+<script>
+(function(){var m=document.querySelector('.masc-m'),h=document.getElementById('ct-h');if(!m||!h)return;
+function f(){m.style.top=(h.offsetTop+h.offsetHeight/2-m.offsetHeight/2)+'px'}
+if(m.complete)f();else m.addEventListener('load',f);addEventListener('resize',f)})();
+</script>
 </body>
 </html>
