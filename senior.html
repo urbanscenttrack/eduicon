@@ -219,6 +219,11 @@ footer .fr{text-align:right;white-space:nowrap}footer .fr .pp{display:inline-blo
 
 
 
+/* ===== 사업 페이지 항목: 선 대신 점 목록 (PC 포함) ===== */
+.card .it{padding:7px 0 7px 18px!important;border:0!important;position:relative}
+.card .it+.it{border-top:0!important}
+.card .it::before{content:"";position:absolute;left:2px;top:17px;width:6px;height:6px;border-radius:50%;background:#202860}
+.card .it .d.only{color:var(--ink);font-weight:500}
 /* ===== 사업 페이지 모바일 마무리 ===== */
 @media (max-width:600px){
   .intro .phw .masc{right:-4px;bottom:-16px;width:96px}
@@ -226,6 +231,18 @@ footer .fr{text-align:right;white-space:nowrap}footer .fr .pp{display:inline-blo
   .sec{padding-top:36px!important;padding-bottom:56px!important}
   .sh h2{font-size:21px}.sh p{margin-top:6px}
   .grp{margin-top:28px!important}
+}
+/* ===== 사업 페이지 모바일: 항목은 선 없이 점 목록으로 ===== */
+@media (max-width:600px){
+  .card .it{padding:7px 0 7px 16px!important;border:0!important;position:relative}
+  .card .it+.it{border-top:0!important}
+  .card .it::before{content:"";position:absolute;left:2px;top:15px;width:5px;height:5px;border-radius:50%;background:#202860}
+  .card .it .t{font-size:15px}.card .it .d{margin-top:2px}
+  .card .it .d.only{color:#16182B;font-weight:500;font-size:14.5px;line-height:1.55}
+  .tl .card .it:first-child,.card>div>.it:first-child{padding-top:10px!important}
+  .row3>div{padding:7px 0 7px 16px!important;border:0!important;position:relative}
+  .row3>div::before{content:"";position:absolute;left:2px;top:15px;width:5px;height:5px;border-radius:50%;background:#202860}
+  .card{min-height:0!important}.yo .side .mid{padding:12px 0!important}
 }
 /* ===== 퀵메뉴·모바일 메뉴 (공통) ===== */
 .fcta,.totop{display:none!important}

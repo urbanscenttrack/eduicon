@@ -227,6 +227,30 @@ footer .fr{text-align:right;white-space:nowrap}footer .fr .pp{display:inline-blo
   .sh h2{font-size:21px}.sh p{margin-top:6px}
   .grp{margin-top:28px!important}
 }
+/* ===== 사업 페이지 모바일: 항목은 선 없이 점 목록으로 ===== */
+@media (max-width:600px){
+  .card .it{padding:7px 0 7px 16px!important;border:0!important;position:relative}
+  .card .it+.it{border-top:0!important}
+  .card .it::before{content:"";position:absolute;left:2px;top:15px;width:5px;height:5px;border-radius:50%;background:#202860}
+  .card .it .t{font-size:15px}.card .it .d{margin-top:2px}
+  .card .it .d.only{color:#16182B;font-weight:500;font-size:14.5px;line-height:1.55}
+  .tl .card .it:first-child,.card>div>.it:first-child{padding-top:10px!important}
+  .row3>div{padding:7px 0 7px 16px!important;border:0!important;position:relative}
+  .row3>div::before{content:"";position:absolute;left:2px;top:15px;width:5px;height:5px;border-radius:50%;background:#202860}
+  .card{min-height:0!important}.yo .side .mid{padding:12px 0!important}
+}
+/* ===== 경제·금융교육 모바일: 대상별 카드로 묶기 ===== */
+@media (max-width:600px){
+  .tl .cols{gap:12px!important;margin-top:14px}
+  .tl .col{border:1px solid #E7E8EC!important;border-radius:16px;padding:18px 18px 10px!important;margin-top:0!important;background:#fff}
+  .tl .col+.col{border-top:1px solid #E7E8EC!important}
+  .tl .lab{align-self:flex-start;display:inline-block;font-size:11px;line-height:1;color:#fff;background:#202860;border-radius:999px;padding:5px 9px;letter-spacing:.02em}
+  .tl .ct{font-size:17px;margin-top:8px;padding-bottom:12px;border-bottom:1px solid #F0F1F4}
+  .tl .card .it:first-child{padding-top:12px!important}
+  .card.row3{border:1px solid #E7E8EC!important;border-radius:16px!important;padding:12px 18px 10px!important;background:#fff!important;margin-top:12px!important}
+  .row3>div{padding-left:16px!important}
+  .grp{display:flex;align-items:center;gap:8px}.grp::before{content:"";width:4px;height:14px;border-radius:2px;background:#E07810}
+}
 /* ===== 퀵메뉴·모바일 메뉴 (공통) ===== */
 .fcta,.totop{display:none!important}
 .eq-side{position:fixed;right:24px;top:50%;transform:translateY(-50%);z-index:70;width:84px;display:flex;flex-direction:column;align-items:center;gap:10px}
