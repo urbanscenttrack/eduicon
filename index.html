@@ -65,7 +65,7 @@ img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{fon
 .num{padding:160px 0}
 .num h2{font-size:44px;line-height:1.4;font-weight:800;letter-spacing:-.04em}
 .num .lead{margin-top:16px;font-size:18px;color:var(--ink2)}
-.num .row{margin-top:56px;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.num .row{margin-top:56px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .num .card{border-radius:24px;background:#fff;box-shadow:0 20px 60px -24px rgba(22,24,43,.22);padding:36px 32px;display:flex;flex-direction:column;min-height:300px}
 .num .card h4{font-size:22px;font-weight:700;color:#6C7080}
 .num .card p{margin-top:10px;font-size:15px;line-height:1.6;color:var(--ink2)}
@@ -169,7 +169,7 @@ footer .pp{color:var(--navy);font-weight:800}
   .hdr nav{display:none}
   .mv .grid{grid-template-columns:1fr}
   .fit{flex-direction:column;height:auto}.ft{flex:none!important;min-height:420px}.ft ul{opacity:1;transform:none;pointer-events:auto}.ft-h h3{font-size:24px}
-  .num .row,.story .nums{grid-template-columns:1fr 1fr}.num .card{min-height:220px;padding:24px}.num .card b{font-size:48px}
+  .story .nums{grid-template-columns:1fr 1fr}.num .card{min-height:220px;padding:24px}.num .card b{font-size:48px}
   .pt .g{grid-template-columns:repeat(3,1fr)}
   .num h2,.biz .hd h2,.field h2,.rev h2,.pt h2,.ct h2{font-size:30px}
   .rev figure{width:300px}
@@ -189,7 +189,7 @@ footer .pp{color:var(--navy);font-weight:800}
   .story,.num,.biz,.pt,.ct{padding:72px 0}
   .field{padding:72px 0 32px}.rev{padding:32px 0 72px}.state{padding:56px 0}
   .story .nums{margin-top:32px;gap:16px}.story .n{padding-top:16px}.story .n b{font-size:40px}.story .n p{font-size:13px;margin-top:8px}.story .msg{margin-top:32px}.story .src{margin-top:20px;font-size:12px}
-  .num .row{margin-top:28px;gap:10px}.num .card{min-height:0;padding:18px 16px;border-radius:16px;box-shadow:0 10px 30px -18px rgba(22,24,43,.25)}.num .card h4{font-size:15px}.num .card p{font-size:13px;margin-top:4px}.num .card b{margin-top:14px;font-size:30px}.num .card b em{font-size:14px;top:3px}.num .note{margin-top:12px;font-size:12px}
+  .num .row{margin-top:28px;gap:10px;grid-template-columns:1fr 1fr}.num .row .card:first-child{grid-column:1/-1}.num .card{min-height:0;padding:18px 16px;border-radius:16px;box-shadow:0 10px 30px -18px rgba(22,24,43,.25)}.num .card h4{font-size:15px}.num .card p{font-size:13px;margin-top:4px}.num .card b{margin-top:14px;font-size:30px}.num .card b em{font-size:14px;top:3px}.num .note{margin-top:12px;font-size:12px}
   .fit{margin-top:28px;gap:10px}
   .ft{min-height:0!important;display:flex;flex-direction:column;border-radius:18px}
   .ft::after{background:linear-gradient(0deg,rgba(20,26,48,.92),rgba(20,26,48,.72))}
@@ -224,14 +224,14 @@ footer .pp{color:var(--navy);font-weight:800}
 
 <!-- 1. 히어로 -->
 <section class="hero" aria-label="에듀이콘 소개">
-  <div class="sl on"><img src="assets/img/biz-1.jpg" alt=""></div>
-  <div class="sl"><img src="assets/img/biz-2.jpg" alt=""></div>
+  <div class="sl on"><img src="assets/img/biz-2.jpg" alt=""></div>
+  <div class="sl"><img src="assets/img/biz-1.jpg" alt=""></div>
   <div class="sl"><img src="assets/img/biz-3.jpg" alt=""></div>
   <div class="sl"><img src="assets/img/biz-4.jpg" alt=""></div>
   <div class="sl"><img src="assets/img/biz-5.jpg" alt=""></div>
   <div class="tx">
     <p class="tag">에듀이콘 사회적협동조합</p>
-    <h1>삶의 모든 순간에<br>배움을 잇습니다<i>.</i></h1>
+    <h1>삶의 모든 순간에<br>배움을 잇<i>:</i>습니다</h1>
   </div>
   <div class="cue">SCROLL<span></span></div>
 </section>
@@ -254,10 +254,9 @@ footer .pp{color:var(--navy);font-weight:800}
   <div class="wrap">
     <h2 class="rv" id="nm-h">에듀이콘이 만난<br>배움의 현장</h2><p class="lead rv">학교와 기관, 마을에서 쌓아 온 숫자입니다.</p>
     <div class="row">
-      <div class="card rv" style="--d:0s"><h4>참여 연인원</h4><p>교육에 참여한 총 인원</p><b><span data-count="732">732</span><em>명</em></b></div>
-      <div class="card rv" style="--d:.12s"><h4>교육 학급</h4><p>학교·기관별 운영 학급</p><b><span data-count="35">35</span><em>개</em></b></div>
-      <div class="card rv" style="--d:.24s"><h4>누적 교육</h4><p>기관별 총 차시 합계</p><b><span data-count="272">272</span><em>차시</em></b></div>
-      <div class="card rv" style="--d:.36s"><h4>함께 한 기관·학교</h4><p>교육을 함께한 기관과 학교</p><b><span data-count="17">17</span><em>곳</em></b></div>
+      <div class="card rv" style="--d:0s"><h4>참여 인원</h4><p>교육에 참여한 총 인원</p><b><span data-count="5000">5,000</span><em>+</em></b></div>
+      <div class="card rv" style="--d:.12s"><h4>누적 교육</h4><p>기관별 총 차시 합계</p><b><span data-count="482">482</span><em>차시</em></b></div>
+      <div class="card rv" style="--d:.24s"><h4>함께 한 기관·학교</h4><p>교육을 함께한 기관과 학교</p><b><span data-count="37">37</span><em>곳</em></b></div>
     </div>
     <p class="note">2026년 기준</p>
   </div>
@@ -268,9 +267,9 @@ footer .pp{color:var(--navy);font-weight:800}
   <div class="wrap">
     <div class="hd rv"><p class="eye">맞춤 교육 찾기</p><h2 id="biz-h">우리 기관에는 어떤 교육이 맞을까요?</h2><p>기관 유형별로 신청할 수 있는 교육을 모았습니다. 누르면 해당 교육 페이지로 이동합니다.</p></div>
     <div class="fit rv">
-      <div class="ft on" tabindex="0"><img src="assets/img/field-2.jpg" alt="" loading="lazy"><div class="ft-h"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0M14.5 15.2a4.2 4.2 0 0 1 6 3.8"/></svg></span><div><small>이런 기관이라면</small><h3>학교·청소년기관</h3></div></div><ul><li><a href="program-1.html"><i>01</i><span>아동·청소년 경제·금융교육<em>경제·금융교육</em></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li><li><a href="program-2.html"><i>02</i><span>청소년 융합 교육<em>청소년 융합 및 사회참여 교육</em></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li><li><a href="program-2.html"><i>02</i><span>사회참여 프로젝트<em>청소년 융합 및 사회참여 교육</em></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li></ul></div>
-      <div class="ft" tabindex="0"><img src="assets/img/field-6.jpg" alt="" loading="lazy"><div class="ft-h"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M10 17.5h4M8.5 7.5h7M8.5 11h5"/></svg></span><div><small>이런 기관이라면</small><h3>복지기관</h3></div></div><ul><li><a href="program-3.html"><i>03</i><span>시니어 디지털 문해 교육<em>시니어를 위한 실버 교육</em></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li><li><a href="program-3.html"><i>03</i><span>시니어 디지털 강사 양성<em>시니어를 위한 실버 교육</em></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li><li><a href="program-1.html"><i>01</i><span>중장년층·취약계층 금융교육<em>경제·금융교육</em></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li></ul></div>
-      <div class="ft" tabindex="0"><img src="assets/img/field-8.jpg" alt="" loading="lazy"><div class="ft-h"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="12" r="3.2"/><circle cx="17" cy="12" r="3.2"/><path d="M10.2 12h3.6M7 5v3.8M17 15.2V19"/></svg></span><div><small>이런 기관이라면</small><h3>단체·지자체</h3></div></div><ul><li><a href="program-4.html"><i>04</i><span>강사 양성 아카데미<em>평생교육아카데미</em></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li><li><a href="program-4.html"><i>04</i><span>평생교육 아카데미<em>평생교육아카데미</em></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li><li><a href="program-5.html"><i>05</i><span>협동조합 설립·운영 코칭<em>사회연대경제 컨설팅</em></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li></ul></div>
+      <div class="ft on" tabindex="0"><img src="assets/img/field-2.jpg" alt="" loading="lazy"><div class="ft-h"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0M14.5 15.2a4.2 4.2 0 0 1 6 3.8"/></svg></span><div><small>이런 기관이라면</small><h3>학교·청소년기관</h3></div></div><ul><li><a href="program-1.html#youth"><i>01</i><span>아동·청소년 경제·금융교육<em>경제·금융교육</em></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li><li><a href="program-2.html#fusion"><i>02</i><span>청소년 융합 교육<em>청소년 융합 및 사회참여 교육</em></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li><li><a href="program-2.html#social"><i>03</i><span>사회참여 프로젝트<em>청소년 융합 및 사회참여 교육</em></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li></ul></div>
+      <div class="ft" tabindex="0"><img src="assets/img/field-6.jpg" alt="" loading="lazy"><div class="ft-h"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M10 17.5h4M8.5 7.5h7M8.5 11h5"/></svg></span><div><small>이런 기관이라면</small><h3>복지기관</h3></div></div><ul><li><a href="program-3.html#literacy"><i>01</i><span>시니어 디지털 문해 교육<em>시니어를 위한 실버 교육</em></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li><li><a href="program-3.html#instructor"><i>02</i><span>시니어 디지털 강사 양성<em>시니어를 위한 실버 교육</em></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li><li><a href="program-1.html#adult"><i>03</i><span>중장년층·취약계층 금융교육<em>경제·금융교육</em></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li></ul></div>
+      <div class="ft" tabindex="0"><img src="assets/img/field-8.jpg" alt="" loading="lazy"><div class="ft-h"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="12" r="3.2"/><circle cx="17" cy="12" r="3.2"/><path d="M10.2 12h3.6M7 5v3.8M17 15.2V19"/></svg></span><div><small>이런 기관이라면</small><h3>단체·지자체</h3></div></div><ul><li><a href="program-4.html#instructor"><i>01</i><span>강사 양성 아카데미<em>평생교육아카데미</em></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li><li><a href="program-4.html#lifelong"><i>02</i><span>평생교육 아카데미<em>평생교육아카데미</em></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li><li><a href="program-5.html#coaching"><i>03</i><span>협동조합 설립·운영 코칭<em>사회연대경제 컨설팅</em></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li></ul></div>
     </div>
   </div>
 </section>
@@ -319,12 +318,12 @@ footer .pp{color:var(--navy);font-weight:800}
     <div class="rv"><h2 id="ct-h">우리 기관에 맞는 교육,<br>함께 이야기해 보세요<i>.</i></h2><p class="lead">교육 대상과 주제, 희망 일정을 알려주시면<br>교육 방향을 함께 정해 드립니다.</p></div>
     <div class="card rv" style="--d:.15s">
       <p class="h">평일 09:00 – 18:00 상담</p>
-      <a class="mail" href="mailto:eduicon1004@naver.com">eduicon1004@naver.com</a>
+      <a class="mail" href="mailto:eduicon1004@gmail.com">eduicon1004@gmail.com</a>
       <a class="btn" href="contact.html">맞춤교육 문의하기 <span aria-hidden="true">→</span></a>
     </div>
   </div>
 </section>
-<footer><div class="wrap"><b>에듀이콘 사회적협동조합</b> · 사업자등록번호 616-82-29486<br>경기도 수원시 효원로 1, 사회혁신공간 팔로우 604호 · eduicon1004@naver.com<br><a class="pp" href="privacy.html">개인정보처리방침</a> · © 에듀이콘 사회적협동조합. All rights reserved.</div></footer>
+<footer><div class="wrap"><b>에듀이콘 사회적협동조합</b> · 사업자등록번호 616-82-29486<br>경기도 수원시 효원로 1, 사회혁신공간 팔로우 604호 · eduicon1004@gmail.com<br><a class="pp" href="privacy.html">개인정보처리방침</a> · © 에듀이콘 사회적협동조합. All rights reserved.</div></footer>
 
 <a class="fcta" id="fcta" href="contact.html">우리 기관 맞춤 교육 문의하기</a>
 <a class="totop" href="#" aria-label="맨 위로"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></a>
@@ -334,7 +333,7 @@ footer .pp{color:var(--navy);font-weight:800}
   var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
   // 히어로 사진 넘김
   var sl=[].slice.call(document.querySelectorAll('.hero .sl')),i=0;
-  if(!reduce) setInterval(function(){sl[i].classList.remove('on');i=(i+1)%sl.length;sl[i].classList.add('on')},5000);
+  if(!reduce) setInterval(function(){sl[i].classList.remove('on');i=(i+1)%sl.length;sl[i].classList.add('on')},3800);
   // 후기 띠: 두 번 이어 붙여 끊김 없이
   var rt=document.getElementById('revTrack');
   var nRev=rt.children.length;rt.innerHTML+=rt.innerHTML;[].slice.call(rt.children).slice(nRev).forEach(function(f){f.setAttribute('aria-hidden','true')});
