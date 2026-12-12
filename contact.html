@@ -369,7 +369,7 @@ a.eq-kk[aria-disabled]{cursor:pointer}
 <script>
 (function(){
   // 구글 Apps Script 웹 앱 주소 (설정 후 받은 주소로 바꾸기)
-  var ENDPOINT='YOUR_APPS_SCRIPT_URL_HERE';
+  var ENDPOINT='https://script.google.com/macros/s/AKfycbzLYjzSthAeEOgg8p7_AIvFrpcJHrtcCYY4l0ZLzwdY6PLE2bgsIgtzQZjh0_ZArjF3mA/exec';
   var f=document.getElementById('qf');if(!f)return;
   // 상세 페이지에서 들어온 경우 해당 사업을 미리 선택 (contact.html?biz=1~5)
   var m=location.search.match(/biz=(\d)/);if(m){var b=f.querySelectorAll('input[name=biz]')[+m[1]-1];if(b)b.checked=true}
