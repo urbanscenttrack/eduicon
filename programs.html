@@ -260,6 +260,36 @@ a.eq-kk[aria-disabled]{cursor:pointer}
 @media (max-width:900px){.eq-mbtn{display:grid}}
 @media (prefers-reduced-motion:reduce){.eq-mbar,.eq-mm,.eq-dim,.eq-top{transition:none}}
 /* ===== /퀵메뉴 ===== */
+
+/* ===== 사업 페이지 모바일 통일 (점 위치·구분선·간격) ===== */
+@media (max-width:600px){
+  /* 점: 첫 줄 가운데에 맞춤 */
+  .card .it::before{display:none}
+  .card .it>p:first-child{position:relative}
+  .card .it>p:first-child::before{content:"";position:absolute;left:-14px;width:5px;height:5px;border-radius:50%;background:#202860;top:calc(.75em - 2.5px)}
+  .card .it>p.d.only:first-child::before{top:calc(.775em - 2.5px)}
+  .row3>div::before{display:none}.row3>div>p:first-child{position:relative}
+  .row3>div>p:first-child::before{content:"";position:absolute;left:-14px;width:5px;height:5px;border-radius:50%;background:#202860;top:calc(.75em - 2.5px)}
+  /* 번호 블록 사이 구분선·간격 통일 */
+  .card.big+.g2{margin-top:28px!important;padding-top:24px;border-top:1px solid #E7E8EC}
+  .g2>*+*,.yo>*+*,.sn>*+*,.sn .stack>*+*{padding-top:24px!important;margin-top:24px!important}
+  .sn .vis+.stack{border-top:1px solid #E7E8EC;padding-top:24px!important;margin-top:28px!important}
+  .sn>*+*{border-top:0!important}
+  /* 기대 효과·사업 목표 */
+  .card.goal{margin-top:28px!important;padding-top:24px!important;border-top:1px solid #E7E8EC!important;gap:10px!important}
+  .goal ul{gap:6px!important}
+  .goal li{position:relative;padding-left:16px}
+  .goal li::before{position:absolute;left:2px;top:calc(.775em - 2.5px);width:5px!important;height:5px!important;margin:0!important}
+  /* 컨설팅: 다른 사업과 같은 왼쪽 정렬 */
+  .stage{margin-bottom:4px}
+  .span{margin-top:24px!important;gap:0!important}
+  .span>div{text-align:left;padding:0!important}
+  .span>div+div{margin-top:24px;padding-top:24px!important;border-top:1px solid #E7E8EC}
+  .span .lab{margin:0}.span .ct{margin-top:2px}
+  .span .d{margin-top:6px;font-size:14px;color:#6C7080}
+  /* 주요사업 목록: 체계적인 교육 운영 간격 */
+  .ops .card .it{padding-top:6px!important}
+}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://www.eduicon.kr/"}, {"@type": "ListItem", "position": 2, "name": "주요사업", "item": "https://www.eduicon.kr/programs"}]}</script>
 </head>
